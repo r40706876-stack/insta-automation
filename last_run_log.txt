@@ -1,26 +1,26 @@
-[main 32a4aec] Record 3D reel publish attempt [skip ci]
+[main f043a48] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-11-29_river_place_run46242977156/publish_started.json
+ create mode 100644 downloads/map3d/2026-11-29_timeline_run46242978933/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3505 s for slot 2026-11-29T14:30:00Z
+waiting 3487 s for slot 2026-11-29T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17916263310568651
+  IG container: 17916277227568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgVDEiJJflR/
-[main 6d98a08] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/DgVQze_wSa7/
+[main 8ff01dc] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-11-29_river_place_run46242977156/published.json
- create mode 100644 downloads/map3d/2026-11-29_river_place_run46242977156/reel.upload.json
+ create mode 100644 downloads/map3d/2026-11-29_timeline_run46242978933/published.json
+ create mode 100644 downloads/map3d/2026-11-29_timeline_run46242978933/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "18152841145483388", "published_utc": "2026-11-29T14:30:53.758306+00:00", "title": "माजुली नदी द्वीप______ द्रोण (बेसिन) की विशाल गतिशील नदी प्रणाली का एक हिस्सा है।", "permalink": "https://www.instagram.com/reel/DgVDEiJJflR/"}
+PUBLISHED {"media_id": "18353570326281797", "published_utc": "2026-11-29T16:30:55.366249+00:00", "title": "अंग्रेजों ने भारत में अंग्रेजी को शिक्षा का माध्यम ___ में बनाया था।", "permalink": "https://www.instagram.com/reel/DgVQze_wSa7/"}
