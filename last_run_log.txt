@@ -1,26 +1,26 @@
-[main 2ee70b1] Record 3D reel publish attempt [skip ci]
+[main 6c9c761] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-11-30_state_place_run46382399994/publish_started.json
+ create mode 100644 downloads/map3d/2026-11-30_timeline_run46382404101/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3428 s for slot 2026-11-30T14:30:00Z
+waiting 3309 s for slot 2026-11-30T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17916403428568651
+  IG container: 17916436611568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgXn3bJuihx/
-[main be49c53] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/DgX1mbJMAwg/
+[main 162b6e2] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-11-30_state_place_run46382399994/published.json
- create mode 100644 downloads/map3d/2026-11-30_state_place_run46382399994/reel.upload.json
+ create mode 100644 downloads/map3d/2026-11-30_timeline_run46382404101/published.json
+ create mode 100644 downloads/map3d/2026-11-30_timeline_run46382404101/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "17905594599379005", "published_utc": "2026-11-30T14:30:54.406202+00:00", "title": "पेरियार नदी इनमें से किस भारतीय राज्य में बहती है?", "permalink": "https://www.instagram.com/reel/DgXn3bJuihx/"}
+PUBLISHED {"media_id": "18128701459931797", "published_utc": "2026-11-30T16:30:54.250173+00:00", "title": "भारतीय रिजर्व बैंक का राष्ट्रीयकरण 1 जनवरी ___ से प्रभावी हुआ।", "permalink": "https://www.instagram.com/reel/DgX1mbJMAwg/"}
