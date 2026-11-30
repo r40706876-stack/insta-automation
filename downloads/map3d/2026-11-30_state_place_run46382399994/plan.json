@@ -1,0 +1,396 @@
+{
+ "template": "state_place",
+ "fps": 24,
+ "id": "c6d19a0321",
+ "question": "पेरियार नदी इनमें से किस भारतीय राज्य में बहती है?",
+ "exam_short": "RRB Group D 2022",
+ "options": [
+  "ओडिशा",
+  "केरल",
+  "पंजाब",
+  "त्रिपुरा"
+ ],
+ "answer": 1,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "place": {
+  "name": "पेरियार",
+  "at": [
+   76.35,
+   10.12
+  ],
+  "kind": "नदी"
+ },
+ "credit": "नक्शा: datameet (MIT) · राज्य सीमाएँ सरलीकृत",
+ "scenes": [
+  {
+   "id": "teaser",
+   "seconds": 2.25,
+   "title": "3D नक्शे पर पूरा समझो",
+   "speak": "नक्शे पर देखिए, पूरा समझ आएगा —",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 27.6,
+    "tilt": 46,
+    "yaw": -22,
+    "from_tilt": 64,
+    "from_span": 40
+   },
+   "actions": [
+    {
+     "type": "build",
+     "t": 0,
+     "dur": 0.7
+    },
+    {
+     "type": "state_on",
+     "name": "Odisha",
+     "color": "#ff7a45",
+     "t": 0.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Odisha",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Kerala",
+     "color": "#4ade80",
+     "t": 0.44999999999999996,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Kerala",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Punjab",
+     "color": "#c084fc",
+     "t": 0.6,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Punjab",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Tripura",
+     "color": "#38bdf8",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Tripura",
+     "t": 1.3
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "hook",
+   "seconds": 3.6,
+   "title": "पेरियार नदी इनमें से किस भारतीय राज्य में बहती है?",
+   "speak": "पेरियार नदी इनमें से किस भारतीय राज्य में बहती है?",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 34
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "पेरियार",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "color": "#ff5a5a",
+     "t": 0.9,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "seconds": 5.2,
+   "title": "पेरियार किस राज्य में है?",
+   "speak": "ओडिशा, केरल, पंजाब या त्रिपुरा? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 30
+   },
+   "actions": [
+    {
+     "type": "state_on",
+     "name": "Odisha",
+     "color": "#ff7a45",
+     "t": 0.2,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Kerala",
+     "color": "#4ade80",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Punjab",
+     "color": "#c084fc",
+     "t": 1.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Tripura",
+     "color": "#38bdf8",
+     "t": 1.85,
+     "raise": 1.5,
+     "glow": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "A  ओडिशा",
+     "at": [
+      83.91,
+      20.21
+     ],
+     "color": "#ff7a45",
+     "t": 0.45,
+     "kind": "state"
+    },
+    {
+     "text": "B  केरल",
+     "at": [
+      76.3,
+      11.026
+     ],
+     "color": "#4ade80",
+     "t": 1.0,
+     "kind": "state"
+    },
+    {
+     "text": "C  पंजाब",
+     "at": [
+      75.638,
+      30.817
+     ],
+     "color": "#c084fc",
+     "t": 1.55,
+     "kind": "state"
+    },
+    {
+     "text": "D  त्रिपुरा",
+     "at": [
+      91.703,
+      23.717
+     ],
+     "color": "#38bdf8",
+     "t": 2.1,
+     "kind": "state"
+    },
+    {
+     "text": "पेरियार",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: B  केरल",
+   "sub": "पेरियार — केरल में",
+   "speak": "सही उत्तर है — केरल। पेरियार, केरल में है।",
+   "cam": {
+    "center": [
+     76.14,
+     10.139999999999999
+    ],
+    "span": 7,
+    "tilt": 38
+   },
+   "actions": [
+    {
+     "type": "state_off",
+     "name": "Odisha",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Punjab",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Tripura",
+     "t": 0.1
+    },
+    {
+     "type": "state_on",
+     "name": "Kerala",
+     "color": "#ffc93c",
+     "t": 0.3,
+     "raise": 1.65,
+     "glow": 0.5
+    },
+    {
+     "type": "ripple",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "पेरियार",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    },
+    {
+     "text": "केरल",
+     "at": [
+      76.3,
+      11.026
+     ],
+     "color": "#ffd25c",
+     "t": 0.5,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "seconds": 5.6,
+   "title": "केरल — याद रखने का तरीका",
+   "sub": "तमिल व मलयालम भाषाओं में परियार का अर्थ ‘‘बड़ी नदी’’ है।",
+   "sub2": "राजधानी: तिरुवनंतपुरम",
+   "sub3": "नदी: पेरियार",
+   "speak": "तमिल व मलयालम भाषाओं में परियार का अर्थ ‘‘बड़ी नदी’’ है। केरल की राजधानी तिरुवनंतपुरम है।",
+   "cam": {
+    "center": [
+     76.14,
+     10.139999999999999
+    ],
+    "span": 7.700000000000001,
+    "tilt": 44,
+    "yaw": -12
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      76.937,
+      8.524
+     ],
+     "t": 0.9,
+     "color": "#3b82f6"
+    }
+   ],
+   "labels": [
+    {
+     "text": "पेरियार",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    },
+    {
+     "text": "तिरुवनंतपुरम (राजधानी)",
+     "at": [
+      76.937,
+      8.524
+     ],
+     "color": "#7eb6ff",
+     "t": 1.3,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 7.01,
+   "title": "याद रखो",
+   "sub": "पेरियार : केरल",
+   "speak": "याद रखिए — पेरियार, केरल। सही था तो कमेंट में लिखिए, और ऐसे ही नक्शे वाले सवालों के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "center": [
+     78.175,
+     9.12
+    ],
+    "span": 20,
+    "tilt": 40,
+    "yaw": 10
+   },
+   "actions": [],
+   "labels": [
+    {
+     "text": "पेरियार",
+     "at": [
+      76.35,
+      10.12
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    }
+   ],
+   "end": true
+  }
+ ],
+ "subject": "Geography"
+}
