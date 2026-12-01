@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "title": "झारखंड की राजधानी क्या है?",
+  "subject": "Geography",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "a4a0648daf3527b479a2d29d336faf8f215cb4a64c84b304365b62c7e8284ed4",
+  "reference": {
+    "subject": "Geography",
+    "subject_hi": "भूगोल",
+    "chapter": "भारत में परिवहन (Transport in India)",
+    "sub": "थल परिवहन (Land Transport)",
+    "question": "झारखंड की राजधानी ......... है।",
+    "options": {
+      "a": "पटना",
+      "b": "जमशेदपुर",
+      "c": "हटिया",
+      "d": "रांची"
+    },
+    "answer": "d",
+    "exams": [
+      "RRB Group-D 01-10-2018 (Shift-III)",
+      "RRB Group-D 22-10-2018 (Shift-II)"
+    ],
+    "explanation": "झारखंड की राजधानी रांची है। झारखंड का गठन 15 नवम्बर, 2000 को हुआ, इसकी राजभाषा हिन्दी और सबसे बड़ा शहर जमशेदपुर है। बिहार के दक्षिणी हिस्से को विभाजित कर झारखंड प्रदेश का सृजन किया गया था।",
+    "times_asked": 2,
+    "years": [
+      "2018"
+    ],
+    "id": "0bd1e87827",
+    "seq": 144
+  },
+  "experiment_format": "map_pyq_challenge",
+  "primary_objective": "follow",
+  "series_next_topic": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+  "series_next_hash": "4fed0441a79aed8ca8e679bf15aab9cb0bd32d9083c6b97c573a9f08089c350b",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: रांची।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही उत्तर रांची, विकल्प पटना भ्रमित",
+    "cta": "दोस्त को यह बताओ"
+  },
+  "share_reason": "परीक्षा में विकल्प भ्रमित करते हैं",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: पटना",
+        "B: रांची"
+      ],
+      "speech": "झारखंड की राजधानी ......... है। नक्शा देखिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "प्रश्न को पहचानना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "मानचित्र पर व्यक्ति बाएं से दाएं चलता है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: पटना",
+        "B: रांची"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्पों की तुलना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "तीर पटना से रांची की ओर चलता है"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: रांची।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर पहचानना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "व्यक्ति रांची पर चलता है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "झारखंड की राजधानी रांची है।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "राज्य की राजधानी का कारण",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "व्यक्ति रांची पर उठता है"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "जानकारी को लागू करना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "व्यक्ति दूसरे राज्य के नक्शे पर चलता है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: रांची।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण शक्ति बढ़ाना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "स्थिर स्क्रीन पर टेक्स्ट दिखाना"
+      }
+    }
+  ]
+}

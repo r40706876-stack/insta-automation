@@ -1,0 +1,11 @@
+[
+  {
+    "url": "user-provided",
+    "excerpt": "Verified question-bank reference; do not add claims beyond this reference: {\"subject\": \"Geography\", \"subject_hi\": \"भूगोल\", \"chapter\": \"भारत में परिवहन (Transport in India)\", \"sub\": \"थल परिवहन (Land Transport)\", \"question\": \"झारखंड की राजधानी ......... है।\", \"options\": {\"a\": \"पटना\", \"b\": \"जमशेदपुर\", \"c\": \"हटिया\", \"d\": \"रांची\"}, \"answer\": \"d\", \"exams\": [\"RRB Group-D 01-10-2018 (Shift-III)\", \"RRB Group-D 22-10-2018 (Shift-II)\"], \"explanation\": \"झारखंड की राजधानी रांची है। झारखंड का गठन 15 नवम्बर, 2000 को हुआ, इसकी राजभाषा हिन्दी और सबसे बड़ा शहर जमशेदपुर है। बिहार के दक्षिणी हिस्से को विभाजित कर झारखंड प्रदेश का सृजन किया गया था।\", \"times_asked\": 2, \"years\": [\"2018\"], \"id\": \"0bd1e87827\", \"seq\": 144}"
+  },
+  {
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "publisher": "Natural Earth, public-domain physical coastline geometry",
+    "note": "Modern Gujarat outline is separately attributed in dandi_map.LICENSE; routes are schematic."
+  }
+]

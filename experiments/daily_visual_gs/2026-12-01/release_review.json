@@ -1,0 +1,43 @@
+{
+  "answer_correct": true,
+  "visual_relevance": false,
+  "hindi_readable": true,
+  "pronunciation_correct": true,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "The 3D viewport shows a generic green outline map of India without state boundaries, labels, or indicators for Jharkhand or Ranchi, failing to visually explain the spoken fact."
+  ],
+  "observed_answer": "B (रांची)",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Question 'झारखंड की राजधानी ........ है।' displayed with options A (पटना) and B (रांची)."
+    },
+    {
+      "scene": 2,
+      "observation": "Countdown timer counts down from 2 to 1 asking viewers to comment A or B."
+    },
+    {
+      "scene": 3,
+      "observation": "Answer 'सही उत्तर है: रांची।' revealed while 3D character walks beside an unlabelled green map outline of India."
+    },
+    {
+      "scene": 4,
+      "observation": "Text 'झारखंड की राजधानी रांची है।' shown while character stands next to the same plain green map shape."
+    },
+    {
+      "scene": 5,
+      "observation": "Text 'यही परीक्षा की आम गलती है।' shown while 3D character walks again beside the plain map outline."
+    },
+    {
+      "scene": 6,
+      "observation": "Revision card displayed clearly showing 'याद रखने की ट्रिक: रांची।' along with the next question topic."
+    }
+  ],
+  "sha256": "6f9d1a649e545d7bb89f218e8fcf3035da1bdbd004a04b9935b6eaa71afbf6a7",
+  "reviewer": "gemini-3.6-flash / actual rendered video and audio",
+  "reviewed_at": "2026-12-01T00:20:02.412767+00:00",
+  "review_type": "automated_multimodal"
+}
