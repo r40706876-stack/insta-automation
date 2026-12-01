@@ -1,0 +1,284 @@
+{
+ "template": "state_place",
+ "fps": 24,
+ "id": "5ae068648b",
+ "question": "किस भारतीय राज्य में सामाजिक त्योहार ‘छापर मेला’’ आयोजित किया जाता है?",
+ "exam_short": "RRB Group-D 2018",
+ "options": [
+  "बिहार",
+  "पंजाब",
+  "उड़ीसा",
+  "गुजरात"
+ ],
+ "answer": 1,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "place": null,
+ "credit": "नक्शा: datameet (MIT) · राज्य सीमाएँ सरलीकृत",
+ "scenes": [
+  {
+   "id": "teaser",
+   "seconds": 2.43,
+   "title": "3D नक्शे पर पूरा समझो",
+   "speak": "नक्शे पर देखिए, पूरा समझ आएगा —",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 27.6,
+    "tilt": 46,
+    "yaw": -22,
+    "from_tilt": 64,
+    "from_span": 40
+   },
+   "actions": [
+    {
+     "type": "build",
+     "t": 0,
+     "dur": 0.7
+    },
+    {
+     "type": "state_on",
+     "name": "Bihar",
+     "color": "#ff7a45",
+     "t": 0.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Bihar",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Punjab",
+     "color": "#4ade80",
+     "t": 0.44999999999999996,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Punjab",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#38bdf8",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Gujarat",
+     "t": 1.3
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "hook",
+   "seconds": 4.11,
+   "title": "किस भारतीय राज्य में सामाजिक त्योहार ‘छापर मेला’’ आयोजित किया जाता है?",
+   "speak": "किस भारतीय राज्य में सामाजिक त्योहार ‘छापर मेला’’ आयोजित किया जाता है?",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 34
+   },
+   "actions": [],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 5.2,
+   "title": "सही राज्य कौन-सा?",
+   "speak": "बिहार, पंजाब, उड़ीसा या गुजरात? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 30
+   },
+   "actions": [
+    {
+     "type": "state_on",
+     "name": "Bihar",
+     "color": "#ff7a45",
+     "t": 0.2,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Punjab",
+     "color": "#4ade80",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#38bdf8",
+     "t": 1.85,
+     "raise": 1.5,
+     "glow": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "A  बिहार",
+     "at": [
+      85.534,
+      25.754
+     ],
+     "color": "#ff7a45",
+     "t": 0.45,
+     "kind": "state"
+    },
+    {
+     "text": "B  पंजाब",
+     "at": [
+      75.638,
+      30.817
+     ],
+     "color": "#4ade80",
+     "t": 1.0,
+     "kind": "state"
+    },
+    {
+     "text": "D  गुजरात",
+     "at": [
+      71.781,
+      22.499
+     ],
+     "color": "#38bdf8",
+     "t": 2.1,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: B  पंजाब",
+   "sub": "छापर मेला — पंजाब",
+   "speak": "सही उत्तर है — पंजाब।",
+   "cam": {
+    "center": [
+     75.41,
+     30.630000000000003
+    ],
+    "span": 7,
+    "tilt": 38
+   },
+   "actions": [
+    {
+     "type": "state_off",
+     "name": "Bihar",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Gujarat",
+     "t": 0.1
+    },
+    {
+     "type": "state_on",
+     "name": "Punjab",
+     "color": "#ffc93c",
+     "t": 0.3,
+     "raise": 1.65,
+     "glow": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "पंजाब",
+     "at": [
+      75.638,
+      30.817
+     ],
+     "color": "#ffd25c",
+     "t": 0.5,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "seconds": 6.75,
+   "title": "पंजाब — याद रखने का तरीका",
+   "sub": "लोहड़ी, दिवाली, गुरूपर्व, टीका, तीज आदि पंजाब के प्रमुख त्यौहार है।",
+   "sub2": "राजधानी: चंडीगढ़",
+   "sub3": "",
+   "speak": "लोहड़ी, दिवाली, गुरूपर्व, टीका, तीज आदि पंजाब के प्रमुख त्यौहार है। पंजाब की राजधानी चंडीगढ़ है।",
+   "cam": {
+    "center": [
+     75.41,
+     30.630000000000003
+    ],
+    "span": 7.700000000000001,
+    "tilt": 44,
+    "yaw": -12
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      76.779,
+      30.733
+     ],
+     "t": 0.9,
+     "color": "#3b82f6"
+    }
+   ],
+   "labels": [
+    {
+     "text": "चंडीगढ़ (राजधानी)",
+     "at": [
+      76.779,
+      30.733
+     ],
+     "color": "#7eb6ff",
+     "t": 1.3,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 7.07,
+   "title": "याद रखो",
+   "sub": "छापर मेला : पंजाब",
+   "speak": "याद रखिए — छापर मेला, पंजाब। सही था तो कमेंट में लिखिए, और ऐसे ही नक्शे वाले सवालों के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "center": [
+     77.819,
+     29.817
+    ],
+    "span": 20,
+    "tilt": 40,
+    "yaw": 10
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Traditional GK"
+}
