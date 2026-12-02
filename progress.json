@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 262,
+ "episode": 263,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -954,7 +954,14 @@
   "ea6bfa6bd3",
   "a4ff5bbd36",
   "d6073c5215",
-  "3cdeba1b93"
+  "3cdeba1b93",
+  "a60005a064",
+  "883405d65b",
+  "21b33c275e",
+  "fe1f513374",
+  "8b2fc27c6f",
+  "bdfbe5ceae",
+  "a9de312ff0"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -989,9 +996,9 @@
   "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q"
  },
  "last": {
-  "seq": 5655,
-  "id": "3cdeba1b93",
-  "time": "2026-12-01 11:30",
+  "seq": 5840,
+  "id": "a9de312ff0",
+  "time": "2026-12-02 01:30",
   "format": "list"
  },
  "carousel_queue": [
