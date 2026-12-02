@@ -1,26 +1,26 @@
-[main 138dac0] Record 3D reel publish attempt [skip ci]
+[main df63341] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-02_state_place_run46842094669/publish_started.json
+ create mode 100644 downloads/map3d/2026-12-02_timeline_run46842098967/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3447 s for slot 2026-12-02T14:30:00Z
+waiting 3430 s for slot 2026-12-02T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17916793752568651
+  IG container: 17916807852568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgcxdN7u6DM/
-[main c5080d3] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/Dgc_MLEBnKa/
+[main 4e261d1] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-02_state_place_run46842094669/published.json
- create mode 100644 downloads/map3d/2026-12-02_state_place_run46842094669/reel.upload.json
+ create mode 100644 downloads/map3d/2026-12-02_timeline_run46842098967/published.json
+ create mode 100644 downloads/map3d/2026-12-02_timeline_run46842098967/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "18103487084395985", "published_utc": "2026-12-02T14:30:55.894497+00:00", "title": "सावित्री नदी ___ में स्थित है।", "permalink": "https://www.instagram.com/reel/DgcxdN7u6DM/"}
+PUBLISHED {"media_id": "18103895903542260", "published_utc": "2026-12-02T16:30:54.961476+00:00", "title": "टाटा आयरन एंड स्टील कंपनी (TISCO) को इनमें से किस वर्ष में निगमित किया गया था?", "permalink": "https://www.instagram.com/reel/Dgc_MLEBnKa/"}
