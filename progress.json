@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 263,
+ "episode": 264,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -961,7 +961,14 @@
   "fe1f513374",
   "8b2fc27c6f",
   "bdfbe5ceae",
-  "a9de312ff0"
+  "a9de312ff0",
+  "52e24280db",
+  "6416cff058",
+  "d7e146b9cf",
+  "69c5110f47",
+  "acb99bd8b0",
+  "a315ee4c14",
+  "187e75a668"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -993,12 +1000,13 @@
   "747dbbee96": "samay ke saath badalne wala sawal",
   "25c9263a96": "samay ke saath badalne wala sawal",
   "5b5415cbb3": "प्रश्न को हल करने के लिए चित्र (रासायनिक संरचना) की आवश्यकता है, जो गायब है।",
-  "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q"
+  "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q",
+  "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself."
  },
  "last": {
-  "seq": 5840,
-  "id": "a9de312ff0",
-  "time": "2026-12-02 01:30",
+  "seq": 5849,
+  "id": "187e75a668",
+  "time": "2026-12-02 04:30",
   "format": "list"
  },
  "carousel_queue": [
