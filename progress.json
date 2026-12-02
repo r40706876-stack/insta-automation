@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 264,
+ "episode": 265,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -968,7 +968,14 @@
   "69c5110f47",
   "acb99bd8b0",
   "a315ee4c14",
-  "187e75a668"
+  "187e75a668",
+  "9b53eaca1f",
+  "fedf0b838e",
+  "fe29432a4d",
+  "b031381806",
+  "4ab23a6b7a",
+  "c332b97ea3",
+  "c560db03e7"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1004,9 +1011,9 @@
   "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself."
  },
  "last": {
-  "seq": 5849,
-  "id": "187e75a668",
-  "time": "2026-12-02 04:30",
+  "seq": 5978,
+  "id": "c560db03e7",
+  "time": "2026-12-02 11:30",
   "format": "list"
  },
  "carousel_queue": [
