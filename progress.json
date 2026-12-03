@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 265,
+ "episode": 266,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -975,7 +975,14 @@
   "b031381806",
   "4ab23a6b7a",
   "c332b97ea3",
-  "c560db03e7"
+  "c560db03e7",
+  "060b24776c",
+  "9d3890776d",
+  "2a81db0f86",
+  "30254fb58c",
+  "ced567ffa3",
+  "38b87fe8dd",
+  "d15653e42c"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1008,12 +1015,13 @@
   "25c9263a96": "samay ke saath badalne wala sawal",
   "5b5415cbb3": "प्रश्न को हल करने के लिए चित्र (रासायनिक संरचना) की आवश्यकता है, जो गायब है।",
   "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q",
-  "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself."
+  "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself.",
+  "9e7c1613d9": "Answer key outdated; PMJUGA launched in 2023, not 2024."
  },
  "last": {
-  "seq": 5978,
-  "id": "c560db03e7",
-  "time": "2026-12-02 11:30",
+  "seq": 6006,
+  "id": "d15653e42c",
+  "time": "2026-12-03 01:30",
   "format": "list"
  },
  "carousel_queue": [
