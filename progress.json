@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 267,
+ "episode": 268,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -989,7 +989,14 @@
   "a288b21fc2",
   "2a2f94a5fe",
   "4edeeb96f8",
-  "5f01a03f41"
+  "5f01a03f41",
+  "49de503d31",
+  "d23ea4f6d9",
+  "43be47f606",
+  "7c71371cf6",
+  "8f00d7f5ec",
+  "95dfa7ce46",
+  "9cc403dfa5"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1023,12 +1030,13 @@
   "5b5415cbb3": "प्रश्न को हल करने के लिए चित्र (रासायनिक संरचना) की आवश्यकता है, जो गायब है।",
   "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q",
   "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself.",
-  "9e7c1613d9": "Answer key outdated; PMJUGA launched in 2023, not 2024."
+  "9e7c1613d9": "Answer key outdated; PMJUGA launched in 2023, not 2024.",
+  "c214d57098": "Official answer (c) अनुरणन) is incorrect; correct answer is प्रतिध्वनि (option d)."
  },
  "last": {
-  "seq": 6142,
-  "id": "5f01a03f41",
-  "time": "2026-12-03 04:30",
+  "seq": 6105,
+  "id": "9cc403dfa5",
+  "time": "2026-12-03 11:30",
   "format": "list"
  },
  "carousel_queue": [
