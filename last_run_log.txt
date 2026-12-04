@@ -1,26 +1,26 @@
-[main 3e9f26b] Record 3D reel publish attempt [skip ci]
+[main 3abf138] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-04_state_place_run47298275974/publish_started.json
+ create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3474 s for slot 2026-12-04T14:30:00Z
+waiting 3426 s for slot 2026-12-04T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17917068378568651
+  IG container: 17917084068568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/Dgh7DA3y5gq/
-[main 09cd2cf] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/DgiIx3jx5i4/
+[main 4cc836a] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-04_state_place_run47298275974/published.json
- create mode 100644 downloads/map3d/2026-12-04_state_place_run47298275974/reel.upload.json
+ create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/published.json
+ create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "17893675998688200", "published_utc": "2026-12-04T14:30:54.574172+00:00", "title": "कुचीपुड़ी दक्षिण-पूर्व भारतीय राज्य ___ की शास्त्रीय नृत्य शैली है।", "permalink": "https://www.instagram.com/reel/Dgh7DA3y5gq/"}
+PUBLISHED {"media_id": "18134961988837773", "published_utc": "2026-12-04T16:31:01.434456+00:00", "title": "भारतीय संविधान में मौलिक (मूल) कर्तव्यों की सूची में, 11 वें मौलिक (मूल) कर्तव्य को किस वर्ष शामिल किया गया था?", "permalink": "https://www.instagram.com/reel/DgiIx3jx5i4/"}
