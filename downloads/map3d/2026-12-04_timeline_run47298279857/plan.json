@@ -1,0 +1,318 @@
+{
+ "template": "timeline",
+ "badge": "MinuteMe 3D टाइमलाइन",
+ "fps": 24,
+ "id": "9dc5d7fbca",
+ "question": "भारतीय संविधान में मौलिक (मूल) कर्तव्यों की सूची में, 11 वें मौलिक (मूल) कर्तव्य को किस वर्ष शामिल किया गया था?",
+ "exam_short": "RRB Group D 2022",
+ "options": [
+  "2004",
+  "2002",
+  "2000",
+  "1999"
+ ],
+ "answer": 1,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "years": [
+  2004,
+  2002,
+  2000,
+  1999
+ ],
+ "answer_year": 2002,
+ "anchors": [
+  {
+   "year": 1995,
+   "label": "भारत WTO में"
+  },
+  {
+   "year": 2016,
+   "label": "नोटबंदी"
+  }
+ ],
+ "chain": [
+  1995,
+  2002,
+  2016
+ ],
+ "slots_opt": {
+  "3": 0,
+  "2": 1,
+  "1": 2,
+  "0": 3
+ },
+ "credit": "MinuteMe GS · PYQ RRB Group D 2022",
+ "scenes": [
+  {
+   "id": "hook",
+   "seconds": 7.63,
+   "title": "भारतीय संविधान में मौलिक (मूल) कर्तव्यों की सूची में, 11 वें मौलिक (मूल) कर्तव्य को किस वर्ष शामिल किया गया था?",
+   "speak": "भारतीय संविधान में मौलिक (मूल) कर्तव्यों की सूची में, 11 वें मौलिक (मूल) कर्तव्य को किस वर्ष शामिल किया गया था?",
+   "cam": {
+    "z": 2.5,
+    "span": 8.0,
+    "elev": 4,
+    "yaw": -28,
+    "from_yaw": -70,
+    "from_span": 13
+   },
+   "actions": [
+    {
+     "type": "pole",
+     "t": 0,
+     "dur": 0.9
+    },
+    {
+     "type": "plate_in",
+     "i": 3,
+     "t": 0.5
+    },
+    {
+     "type": "plate_in",
+     "i": 2,
+     "t": 0.6799999999999999
+    },
+    {
+     "type": "plate_in",
+     "i": 1,
+     "t": 0.86
+    },
+    {
+     "type": "plate_in",
+     "i": 0,
+     "t": 1.04
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 6.67,
+   "title": "सही वर्ष कौन-सा?",
+   "speak": "2004, 2002, 2000 या 1999? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "z": 2.5,
+    "span": 7.4,
+    "elev": 6,
+    "yaw": 18
+   },
+   "actions": [],
+   "labels": [
+    {
+     "text": "D",
+     "plate": 3,
+     "color": "#38bdf8",
+     "t": 0.2,
+     "kind": "letter"
+    },
+    {
+     "text": "C",
+     "plate": 2,
+     "color": "#c084fc",
+     "t": 0.5,
+     "kind": "letter"
+    },
+    {
+     "text": "B",
+     "plate": 1,
+     "color": "#4ade80",
+     "t": 0.8,
+     "kind": "letter"
+    },
+    {
+     "text": "A",
+     "plate": 0,
+     "color": "#ff7a45",
+     "t": 1.0999999999999999,
+     "kind": "letter"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: B  2002",
+   "sub": "",
+   "speak": "सही उत्तर है — 2002।",
+   "cam": {
+    "z": 2.5,
+    "span": 6.4,
+    "elev": 2,
+    "yaw": -10
+   },
+   "actions": [
+    {
+     "type": "focus",
+     "i": 1,
+     "t": 0.15
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "trick",
+   "seconds": 4.75,
+   "title": "याद रखने की ट्रिक",
+   "sub": "1995 में भारत WTO में",
+   "speak": "याद रखने की ट्रिक — 1995 में भारत WTO में।",
+   "cam": {
+    "z": 0,
+    "focus_year": 1995,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 16
+   },
+   "actions": [
+    {
+     "type": "chain",
+     "t": 0.1
+    },
+    {
+     "type": "anchor_in",
+     "year": 1995,
+     "t": 0.4
+    },
+    {
+     "type": "dot_at",
+     "year": 1995,
+     "t": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "text": "भारत WTO में",
+     "year": 1995,
+     "color": "#d9e6f2",
+     "t": 0.8,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "seconds": 3.04,
+   "title": "+7 साल",
+   "sub": "1995 में भारत WTO में, 7 साल बाद 2002",
+   "speak": "7 साल बाद, 2002।",
+   "counter": [
+    1995,
+    2002
+   ],
+   "cam": {
+    "z": 0,
+    "focus_year": 2002,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "travel",
+     "from": 1995,
+     "to": 2002,
+     "t": 0.1,
+     "dur": 1.1,
+     "keep": true
+    },
+    {
+     "type": "pulse",
+     "year": 2002,
+     "t": 1.2
+    }
+   ],
+   "labels": [
+    {
+     "text": "भारत WTO में",
+     "year": 1995,
+     "color": "#d9e6f2",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "यह सवाल  +7",
+     "year": 2002,
+     "color": "#ffd25c",
+     "t": 1.2,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "seconds": 3.2,
+   "title": "+14 साल",
+   "sub": "1995 में भारत WTO में, उसके 7 साल बाद 2002, फिर 2016 में नोटबंदी।",
+   "speak": "फिर 2016 में नोटबंदी।",
+   "counter": [
+    2002,
+    2016
+   ],
+   "cam": {
+    "z": 0,
+    "focus_year": 2016,
+    "span": 6.8,
+    "elev": 9,
+    "yaw": 0
+   },
+   "actions": [
+    {
+     "type": "anchor_in",
+     "year": 2016,
+     "t": 0.1
+    },
+    {
+     "type": "travel",
+     "from": 2002,
+     "to": 2016,
+     "t": 0.5,
+     "dur": 1.1
+    }
+   ],
+   "labels": [
+    {
+     "text": "भारत WTO में",
+     "year": 1995,
+     "color": "#d9e6f2",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "यह सवाल  +7",
+     "year": 2002,
+     "color": "#ffd25c",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "नोटबंदी  +14",
+     "year": 2016,
+     "color": "#d9e6f2",
+     "t": 1.4,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 8.67,
+   "title": "याद रखो",
+   "sub": "2002",
+   "speak": "याद रखिए — 2002। सही था तो कमेंट में लिखिए, और रोज़ ऐसे PYQ के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "z": 2.5,
+    "span": 8.4,
+    "elev": 10,
+    "yaw": -20
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Polity"
+}
