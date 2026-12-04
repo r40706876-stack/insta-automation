@@ -1,0 +1,8 @@
+{
+  "safe_to_publish": false,
+  "blocking_reasons": [
+    "unverified visual_relevance"
+  ],
+  "sha256": "959836fa191c4646a259d8ceb553716e7c2a411c6c8787c835daec89bd3fec0e",
+  "version": "rendered_release_v1"
+}

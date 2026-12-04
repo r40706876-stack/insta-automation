@@ -1,0 +1,341 @@
+{
+  "title": "आठवीं पंचवर्षीय योजना के प्रधानमंत्री",
+  "subject": "अर्थशास्त्र",
+  "topic_key": "aathvi_panchvarshiya_yojana_prime_minister",
+  "share_reason": "आठवीं योजना के प्रधानमंत्री को सही पहचानना आसान",
+  "recall": "याद रखने की ट्रिक: पी.वी. नरसिम्हा राव।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "आठवीं योजना के प्रधानमंत्री को सही पहचानना आसान",
+    "cta": "दोस्त को भेजें, याद रखें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "आठवीं पंचवर्षीय योजना के दौरान भारत के प्रधानमंत्री कौन थे? दृश्य देखिए।",
+      "teaches": "प्रश्न पहचान",
+      "visual_action": "एक व्यक्ति स्क्रीन पर चलकर प्रश्न चिह्न दिखाता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "आठवीं पंचवर्षीय योजना के दौरान भारत के प्रधानमंत्री कौन थे?",
+      "quiz_options": [
+        "A: राजीव गांधी",
+        "B: पी.वी. नरसिम्हा राव"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "दो व्यक्ति बाएँ‑दाएँ चलकर विकल्प A और B दिखाते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            -0.15,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_1",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            1.65,
+            0,
+            0
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: राजीव गांधी",
+        "B: पी.वी. नरसिम्हा राव"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: पी.वी. नरसिम्हा राव।",
+      "speech": "सही उत्तर है: पी.वी. नरसिम्हा राव।",
+      "teaches": "सही उत्तर पहचान",
+      "visual_action": "एक व्यक्ति केंद्र में उठकर उत्तर दर्शाता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "rise",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "8वीं पंचवर्षीय योजना 1992-1997 तक थी।",
+      "speech": "8वीं पंचवर्षीय योजना 1992-1997 तक थी।",
+      "teaches": "योजना और WTO का संबंध",
+      "visual_action": "एक व्यक्ति assembly से planet तक चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "assembly",
+          "action": "none",
+          "id": "object_0",
+          "label": "",
+          "color": "#b6b9ad",
+          "pos": [
+            -1.8,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "planet",
+          "action": "none",
+          "id": "object_1",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_2",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "तुलनात्मक समझ",
+      "visual_action": "दो व्यक्ति assembly और planet पर चलकर तुलना दिखाते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "pos": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_1",
+          "pos": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: पी.वी. नरसिम्हा",
+      "speech": "याद रखने की ट्रिक: पी.वी. नरसिम्हा राव।",
+      "teaches": "स्मरण",
+      "visual_action": "सभी वस्तुएँ स्थिर रहती हैं, रिवीजन कार्ड दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ],
+  "speech": [
+    "आठवीं पंचवर्षीय योजना के दौरान भारत के प्रधानमंत्री कौन थे? दृश्य देखिए।",
+    "दो सेकंड सोचिए: A या B?",
+    "सही उत्तर है: पी.वी. नरसिम्हा राव।",
+    "8वीं पंचवर्षीय योजना 1992-1997 तक थी।",
+    "यही परीक्षा की आम गलती है।",
+    "याद रखने की ट्रिक: पी.वी. नरसिम्हा राव।"
+  ],
+  "titles": [
+    [
+      "पहले अपना जवाब चुनिए",
+      "A या B — सोचिए"
+    ],
+    [
+      "कमेंट में लिखिए: A या B?",
+      "दो सेकंड सोचिए: A या B?"
+    ],
+    [
+      "सही उत्तर",
+      "सही उत्तर है: पी.वी. नरसिम्हा राव।"
+    ],
+    [
+      "तथ्य समझिए",
+      "8वीं पंचवर्षीय योजना 1992-1997 तक थी।"
+    ],
+    [
+      "खुद को जाँचिए",
+      "यही परीक्षा की आम गलती है।"
+    ],
+    [
+      "रिवीजन कार्ड",
+      "याद रखने की ट्रिक: पी.वी. नरसिम्हा"
+    ]
+  ],
+  "requested_topic": "आठवीं पंचवर्षीय योजना के दौरान भारत के प्रधानमंत्री कौन थे?",
+  "automatic_selection": false,
+  "planner": "Groq / openai/gpt-oss-20b",
+  "auditor": "Gemini / gemini-3.8-flash",
+  "dynamic": true,
+  "topic_policy": "easy_single_concept_v1",
+  "quality_version": "rich_3d_v1",
+  "primary_objective": "save",
+  "series_next_topic": "इनमें से किस पंचवर्षीय योजना में गरीबी हटाना और आत्मनिर्भरता प्राप्त करना मुख्य उद्देश्य था?"
+}
