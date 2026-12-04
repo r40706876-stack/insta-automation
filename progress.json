@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 268,
+ "episode": 269,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -996,7 +996,14 @@
   "7c71371cf6",
   "8f00d7f5ec",
   "95dfa7ce46",
-  "9cc403dfa5"
+  "9cc403dfa5",
+  "b3e5165cd3",
+  "e704c62ecc",
+  "c6c31dd06a",
+  "d26265d3b2",
+  "c5711cf8b4",
+  "30d3cff78b",
+  "ae670e83c1"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1031,12 +1038,13 @@
   "89cbc126b7": "Answer key incorrect; formation is in Article 243P, not 243Q",
   "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself.",
   "9e7c1613d9": "Answer key outdated; PMJUGA launched in 2023, not 2024.",
-  "c214d57098": "Official answer (c) अनुरणन) is incorrect; correct answer is प्रतिध्वनि (option d)."
+  "c214d57098": "Official answer (c) अनुरणन) is incorrect; correct answer is प्रतिध्वनि (option d).",
+  "9ececbb4f3": "Answer key mismatches question; asks bytes but options give larger units."
  },
  "last": {
-  "seq": 6105,
-  "id": "9cc403dfa5",
-  "time": "2026-12-03 11:30",
+  "seq": 6411,
+  "id": "ae670e83c1",
+  "time": "2026-12-04 01:30",
   "format": "list"
  },
  "carousel_queue": [
