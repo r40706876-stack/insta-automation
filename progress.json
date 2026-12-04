@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 269,
+ "episode": 270,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -1003,7 +1003,14 @@
   "d26265d3b2",
   "c5711cf8b4",
   "30d3cff78b",
-  "ae670e83c1"
+  "ae670e83c1",
+  "5683cfb3b4",
+  "22b4b109ac",
+  "a77085fe58",
+  "ca01d21365",
+  "79ef31f63f",
+  "40d120d7db",
+  "027a25d3ec"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1042,9 +1049,9 @@
   "9ececbb4f3": "Answer key mismatches question; asks bytes but options give larger units."
  },
  "last": {
-  "seq": 6411,
-  "id": "ae670e83c1",
-  "time": "2026-12-04 01:30",
+  "seq": 6457,
+  "id": "027a25d3ec",
+  "time": "2026-12-04 04:30",
   "format": "list"
  },
  "carousel_queue": [
