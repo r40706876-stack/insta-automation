@@ -1,0 +1,320 @@
+{
+ "template": "state_place",
+ "fps": 24,
+ "id": "8332cfca47",
+ "question": "कुचीपुड़ी दक्षिण-पूर्व भारतीय राज्य ____ की शास्त्रीय नृत्य शैली है।",
+ "exam_short": "RRB Group-D 2018",
+ "options": [
+  "आंध्र प्रदेश",
+  "केरल",
+  "कर्नाटक",
+  "तमिलनाडु"
+ ],
+ "answer": 0,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "place": null,
+ "credit": "नक्शा: datameet (MIT) · राज्य सीमाएँ सरलीकृत",
+ "scenes": [
+  {
+   "id": "teaser",
+   "seconds": 2.06,
+   "title": "3D नक्शे पर पूरा समझो",
+   "speak": "नक्शे पर देखिए, पूरा समझ आएगा —",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 27.6,
+    "tilt": 46,
+    "yaw": -22,
+    "from_tilt": 64,
+    "from_span": 40
+   },
+   "actions": [
+    {
+     "type": "build",
+     "t": 0,
+     "dur": 0.7
+    },
+    {
+     "type": "state_on",
+     "name": "Andhra Pradesh",
+     "color": "#ff7a45",
+     "t": 0.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Andhra Pradesh",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Kerala",
+     "color": "#4ade80",
+     "t": 0.44999999999999996,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Kerala",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Karnataka",
+     "color": "#c084fc",
+     "t": 0.6,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Karnataka",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Tamil Nadu",
+     "color": "#38bdf8",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Tamil Nadu",
+     "t": 1.3
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "hook",
+   "seconds": 3.73,
+   "title": "कुचीपुड़ी दक्षिण-पूर्व भारतीय राज्य ____ की शास्त्रीय नृत्य शैली है।",
+   "speak": "कुचीपुड़ी दक्षिण-पूर्व भारतीय राज्य किस की शास्त्रीय नृत्य शैली है।",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 34
+   },
+   "actions": [],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 5.2,
+   "title": "सही राज्य कौन-सा?",
+   "speak": "आंध्र प्रदेश, केरल, कर्नाटक या तमिलनाडु? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 30
+   },
+   "actions": [
+    {
+     "type": "state_on",
+     "name": "Andhra Pradesh",
+     "color": "#ff7a45",
+     "t": 0.2,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Kerala",
+     "color": "#4ade80",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Karnataka",
+     "color": "#c084fc",
+     "t": 1.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Tamil Nadu",
+     "color": "#38bdf8",
+     "t": 1.85,
+     "raise": 1.5,
+     "glow": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "A  आंध्र प्रदेश",
+     "at": [
+      79.882,
+      15.733
+     ],
+     "color": "#ff7a45",
+     "t": 0.45,
+     "kind": "state"
+    },
+    {
+     "text": "B  केरल",
+     "at": [
+      76.3,
+      11.026
+     ],
+     "color": "#4ade80",
+     "t": 1.0,
+     "kind": "state"
+    },
+    {
+     "text": "C  कर्नाटक",
+     "at": [
+      76.574,
+      15.04
+     ],
+     "color": "#c084fc",
+     "t": 1.55,
+     "kind": "state"
+    },
+    {
+     "text": "D  तमिलनाडु",
+     "at": [
+      78.38,
+      11.413
+     ],
+     "color": "#38bdf8",
+     "t": 2.1,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: A  आंध्र प्रदेश",
+   "sub": "",
+   "speak": "सही उत्तर है — आंध्र प्रदेश।",
+   "cam": {
+    "center": [
+     80.77,
+     15.5
+    ],
+    "span": 10.8,
+    "tilt": 38
+   },
+   "actions": [
+    {
+     "type": "state_off",
+     "name": "Kerala",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Karnataka",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Tamil Nadu",
+     "t": 0.1
+    },
+    {
+     "type": "state_on",
+     "name": "Andhra Pradesh",
+     "color": "#ffc93c",
+     "t": 0.3,
+     "raise": 1.65,
+     "glow": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "आंध्र प्रदेश",
+     "at": [
+      79.882,
+      15.733
+     ],
+     "color": "#ffd25c",
+     "t": 0.5,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "seconds": 5.64,
+   "title": "आंध्र प्रदेश — याद रखने का तरीका",
+   "sub": "कुचीपुड़ी दक्षिण-पूर्व राज्य आंध्र प्रदेश की शास्त्रीय नृत्य शैली है।",
+   "sub2": "राजधानी: अमरावती",
+   "sub3": "",
+   "speak": "कुचीपुड़ी दक्षिण-पूर्व राज्य आंध्र प्रदेश की शास्त्रीय नृत्य शैली है। आंध्र प्रदेश की राजधानी अमरावती है।",
+   "cam": {
+    "center": [
+     80.77,
+     15.5
+    ],
+    "span": 11.880000000000003,
+    "tilt": 44,
+    "yaw": -12
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      80.516,
+      16.573
+     ],
+     "t": 0.9,
+     "color": "#3b82f6"
+    }
+   ],
+   "labels": [
+    {
+     "text": "अमरावती (राजधानी)",
+     "at": [
+      80.516,
+      16.573
+     ],
+     "color": "#7eb6ff",
+     "t": 1.3,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 6.45,
+   "title": "याद रखो",
+   "sub": "आंध्र प्रदेश",
+   "speak": "याद रखिए — आंध्र प्रदेश। सही था तो कमेंट में लिखिए, और ऐसे ही नक्शे वाले सवालों के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "center": [
+     79.941,
+     14.733
+    ],
+    "span": 20,
+    "tilt": 40,
+    "yaw": 10
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Traditional GK"
+}
