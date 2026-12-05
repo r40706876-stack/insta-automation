@@ -1,0 +1,26 @@
+{
+  "topic": "new_topic",
+  "run_id": "47559484763",
+  "attempt": "1",
+  "status": "failed",
+  "events": [
+    {
+      "stage": "plan_new_topic",
+      "status": "started",
+      "log": "0_plan_new_topic.log"
+    },
+    {
+      "stage": "plan_new_topic",
+      "status": "failed",
+      "code": "process_failed",
+      "detail": "Plan repair 1 Audit: ['All scenes demonstrate the intended teaching actions; factual answer matches evidence; no invented facts or unsupported claims.']\nTraceback (most recent call last):\n  File \"/home/runner/work/insta-automation/insta-automation/gs_animation_studio/planner.py\", line 397, in <module>\n    generate(sys.argv[1],sys.argv[2],os.getenv('STUDIO_TOPIC_TEXT','').strip(),os.getenv('STUDIO_SUBJECT','auto'),os.getenv('STUDIO_REFERENCE_TEXT',''))\n  File \"/home/runner/work/insta-automation/insta-automation/gs_animation_studio/planner.py\", line 328, in generate\n    p,provider=ask(prompt,schema=plan_schema(KINDS,ACTIONS))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/insta-automation/insta-automation/gs_animation_studio/planner.py\", line 43, in ask\n    raise RuntimeError('Topic planner unavailable: '+('; '.join(errors) or 'GROQ_API_KEY or GEMINI_API_KEY required'))\nRuntimeError: Topic planner unavailable: Groq HTTP 429 Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2k0a6jpep1rp8qpsaq1q9ef` service tier `on_demand` on tokens per minute (TPM): Limit 8; Groq HTTP 429 Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2k0a6jpep1rp8qpsaq1q9ef` service tier `on_demand` on tokens per minute (TPM): Limit 80; Groq HTTP 404 The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.; Gemini HTTP 400 The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very l; Gemini HTTP 400 The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very l; Gemini HTTP 400 The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very l; Gemini HTTP 400 The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very l; Cloudflare HTTP 429\n"
+    }
+  ],
+  "repairs": [],
+  "injected_failures": [],
+  "instagram_publish": false,
+  "failure": {
+    "type": "StageError",
+    "message": "plan_new_topic: process_failed"
+  }
+}

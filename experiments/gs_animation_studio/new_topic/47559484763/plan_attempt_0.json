@@ -1,0 +1,217 @@
+{
+  "pyq_challenge": true,
+  "recall": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+  "title": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति",
+  "subject": "भूगोल",
+  "topic_key": "duniya_ke_sabse_bade_railway_me_indian_railway_ki_sthiti",
+  "share_reason": "परीक्षा में अक्सर विकल्प भ्रमित करते हैं",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही उत्तर अहमदाबाद‑मुंबई याद रहेगा",
+    "cta": "अब साथ में क्विज़ करें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? दृश्य देखिए।",
+      "teaches": "विकल्प पहचान",
+      "visual_action": "एक व्यक्ति मानचित्र की ओर चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "label": "विचारक",
+          "id": "object_0",
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "सही विकल्प चुनना",
+      "visual_action": "तीर दो विकल्पों के बीच घूमता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "विकल्प तीर",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "speech": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "teaches": "सही उत्तर याद रखना",
+      "visual_action": "मानचित्र पर अहमदाबाद‑मुंबई रूट ट्रेस होता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              72.58,
+              23.03
+            ],
+            [
+              72.88,
+              19.07
+            ]
+          ],
+          "label": "रेलवे रूट",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "(12ii) जल परिवहन (Water Transport)।",
+      "speech": "(12ii) जल परिवहन (Water Transport)।",
+      "teaches": "बुलेट ट्रेन का महत्व",
+      "visual_action": "ट्रेन मानचित्र पर मुंबई‑अहमदाबाद दिशा में चलती है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "label": "बुलेट ट्रेन",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "विश्व तुलना समझें",
+      "visual_action": "ग्लोब पर रूस‑चीन रूट दिखते हैं, भारत का रूट हाइलाइट",
+      "setting": "space",
+      "objects": [
+        {
+          "kind": "planet",
+          "action": "spin",
+          "label": "ग्लोब",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: अहमदाबाद और",
+      "speech": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+      "teaches": "जल्दी याद रखें",
+      "visual_action": "टेक्स्ट स्क्रीन पर उत्तर दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "map",
+          "action": "none",
+          "map_region": "india",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    }
+  ]
+}
