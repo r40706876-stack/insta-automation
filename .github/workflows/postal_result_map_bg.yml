@@ -1,0 +1,30 @@
+name: Result-map reel background options (Cloudflare, free)
+# Sirf is preview branch par. main ya koi purani file nahi chhuti.
+on:
+  push:
+    branches: ['preview/postal-result-map-bg-20261205']
+    paths: ['oneoffs/result_map_bg/**', '.github/workflows/result_map_bg.yml']
+permissions:
+  contents: read
+jobs:
+  bg:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests
+      - name: Background banao
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python -u oneoffs/result_map_bg/gen.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Result_Map_BG
+          path: /tmp/bg/
