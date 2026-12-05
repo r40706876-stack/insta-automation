@@ -1,26 +1,59 @@
-[main 3abf138] Record 3D reel publish attempt [skip ci]
- 1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/publish_started.json
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-waiting 3426 s for slot 2026-12-04T16:30:00Z
+FORMAT: list
+  Gemini text models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
+  Groq llama-3.3-70b-versatile: HTTP 404
+  7 PYQ topic (AI): भारतीय संस्थान
+  7 PYQ topic: स्थैतिक सामान्य ज्ञान (Static GK) / स्थैतिक सामान्य ज्ञान (Static GK)
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 2) 
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 2) 
+  Gemini gemini-3.7-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-3.7-flash: HTTP 429 (koshish 2) 
+  Gemini gemini-flash-latest: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-flash-latest: HTTP 429 (koshish 2) 
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-3.8-flash: HTTP 429 (koshish 2) 
+  Gemini gemini-3.7-flash: HTTP 429 (koshish 1) {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+  Gemini gemini-3.7-flash: HTTP 429 (koshish 2) 
+LIST REEL TAIYAR: generated_reels/science_pyq_reel.mp4 (10s)
+
+CAPTION:
+📅 Day 45/100 • 100 दिन में पूरा GS | कल Day 46/100 - Follow करो ताकि छूटे नहीं
+📤 ये reel उस दोस्त को भेजो जो Group D / NTPC / SSC / Police की तैयारी कर रहा है!
+
+📚 सामान्य ज्ञान के 7 PYQ - RRB, SSC, Police, Patwari, Army, State Exams के लिए (Save करो)
+
+1. दक्षिण-पश्चिम रेलवे जोन का मुख्यालय कहाँ स्थित है? → हुबली
+2. प्रधानमंत्री कौशल विकास योजना (PMKVY) किस वर्ष शुरू की गई थी? → 2015
+3. अखिल भारतीय ग्रामीण वित्तीय समावेशन सर्वेक्षण (NAFIS) किस संगठन द्वारा आयोजित किया जाता है? → NABARD
+4. शिक्षा मंत्रालय के अंतर्गत शास्त्रीय भाषाओं के संवर्धन का कार्य कौन-सा संस्थान संभालता है? → केंद्रीय भारतीय भाषा संस्थान
+5. प्रशांत चंद्र महालनोबिस ने किस संस्था की स्थापना की थी? → भारतीय सांख्यिकी संस्थान
+6. भारत में राष्ट्रीय ग्रामीण विकास एवं पंचायती राज संस्थान का मुख्यालय कहाँ स्थित है? → हैदराबाद
+7. पहला "संस्कृत आयोग" किस वर्ष गठित किया गया था? → 1956
+
+💬 कितने पहले से आते थे? कमेंट करो: 7/7?
+📤 Save करो + उस दोस्त को भेजो जो exam की तैयारी कर रहा है।
+GK GK Questions | RRB NTPC, Group D, SSC GD, State Exam PYQ
+⏱ MinuteMe_GS - एक मिनट, एक PYQ - पक्का!
+📲 Free test / notes: WhatsApp 8989971379
+
+#gkquiz #rrbntpc #sscgd #gkpyq #gk
+SCHEDULE: video ready; target 2026-12-05T01:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17917084068568651
+  IG container: 17917130703568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgiIx3jx5i4/
-[main 4cc836a] Save 3D reel Instagram receipt [skip ci]
- 2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/published.json
- create mode 100644 downloads/map3d/2026-12-04_timeline_run47298279857/reel.upload.json
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-PUBLISHED {"media_id": "18134961988837773", "published_utc": "2026-12-04T16:31:01.434456+00:00", "title": "भारतीय संविधान में मौलिक (मूल) कर्तव्यों की सूची में, 11 वें मौलिक (मूल) कर्तव्य को किस वर्ष शामिल किया गया था?", "permalink": "https://www.instagram.com/reel/DgiIx3jx5i4/"}
+REMINDER: reel ready, publication due within 10 minutes: 2026-12-05T01:30:00Z
+  LIVE: https://www.instagram.com/reel/DgjAo1fRynr/
+INSTAGRAM PE POST HO GAYA: 18643885585013568
