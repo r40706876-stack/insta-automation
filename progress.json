@@ -1,6 +1,6 @@
 {
  "next_seq": 139,
- "episode": 273,
+ "episode": 274,
  "posted": [
   "684d76bcbc",
   "6bb20b4a07",
@@ -1030,7 +1030,13 @@
   "3080c61114",
   "7a73dc944f",
   "23b665f69c",
-  "40833406c1"
+  "40833406c1",
+  "7bb6059dbf",
+  "c7af0917aa",
+  "3b5113ea60",
+  "0f0cf2c2e4",
+  "438b99138d",
+  "deef762d2e"
  ],
  "skipped": {
   "bdd1ce5a8b": "उत्तर कुंजी वर्तमान स्थिति के अनुसार गलत है।",
@@ -1066,12 +1072,13 @@
   "c5c0cbfd09": "Translation error: Option (b) 'Legislative Assembly' was translated as 'विधान सभा', making option (b) identical to the question itself.",
   "9e7c1613d9": "Answer key outdated; PMJUGA launched in 2023, not 2024.",
   "c214d57098": "Official answer (c) अनुरणन) is incorrect; correct answer is प्रतिध्वनि (option d).",
-  "9ececbb4f3": "Answer key mismatches question; asks bytes but options give larger units."
+  "9ececbb4f3": "Answer key mismatches question; asks bytes but options give larger units.",
+  "78449ec7ab": "उत्तर कुंजी गलत है; गोपुरम द्रविड़ शैली की मुख्य विशेषता है, वेसर शैली की नहीं।"
  },
  "last": {
-  "seq": 6694,
-  "id": "40833406c1",
-  "time": "2026-12-05 04:30",
+  "seq": 6755,
+  "id": "deef762d2e",
+  "time": "2026-12-05 11:30",
   "format": "list"
  },
  "carousel_queue": [
