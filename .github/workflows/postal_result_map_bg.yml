@@ -3,7 +3,7 @@ name: Result-map reel background options (Cloudflare, free)
 on:
   push:
     branches: ['preview/postal-result-map-bg-20261205']
-    paths: ['oneoffs/result_map_bg/**', '.github/workflows/result_map_bg.yml']
+    paths: ['oneoffs/result_map_bg/**', '.github/workflows/postal_result_map_bg.yml']
 permissions:
   contents: write
 jobs:
