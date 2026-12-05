@@ -5,15 +5,13 @@ on:
     branches: ['preview/postal-result-map-bg-20261205']
     paths: ['oneoffs/result_map_bg/**', '.github/workflows/result_map_bg.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   bg:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -28,3 +26,9 @@ jobs:
         with:
           name: Result_Map_BG
           path: /tmp/bg/
+      - name: Branch par save
+        if: always()
+        run: |
+          mkdir -p oneoffs/result_map_bg/out && cp /tmp/bg/*.jpg oneoffs/result_map_bg/out/ 2>/dev/null || true
+          git config user.name "postal-bot"; git config user.email "bot@postaledge.in"
+          git add oneoffs/result_map_bg/out && git commit -qm "background options [skip ci]" && git push -q || echo "kuch save nahi"
