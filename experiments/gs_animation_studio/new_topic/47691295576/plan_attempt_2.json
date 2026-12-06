@@ -1,0 +1,238 @@
+{
+  "type": null,
+  "title": "एशियाटिक सोसायटी ऑफ बंगाल की स्थापना का वर्ष",
+  "subject": "इतिहास",
+  "topic_key": "ashiyatik_society_of_bengal_establishment_year",
+  "share_reason": "सही उत्तर याद रखने से परीक्षा में गलती कम होगी",
+  "recall": "याद रखने की ट्रिक: 1784।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही वर्ष 1784 याद रख कर अंक बढ़ाएँ",
+    "cta": "अब साथ में याद करें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी? दृश्य देखिए।",
+      "teaches": "प्रश्न की पहचान और विकल्प सोच",
+      "visual_action": "एक बड़े प्रश्न चिह्न के साथ पाठ प्रकट होता है और भवन ऊपर उठता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "building",
+          "action": "rise",
+          "label": "अस्सोसिएशन",
+          "id": "object_0",
+          "color": "#b1a4d3",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ],
+      "hook_question": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी?",
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्पों पर विचार",
+      "visual_action": "दो बॉक्स घूमते हुए विकल्प दिखाते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "box",
+          "action": "spin",
+          "label": "1784",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "box",
+          "action": "spin",
+          "label": "1884",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: 1784।",
+      "speech": "सही उत्तर है: 1784।",
+      "teaches": "सही वर्ष की पुष्टि",
+      "visual_action": "पुस्तक ऊपर उठती है और वर्ष दिखाती है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "rise",
+          "label": "1784",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "इस संस्था की स्थापना का उद्देश्य",
+      "speech": "इस संस्था की स्थापना का उद्देश्य प्राच्य शिक्षा को बढ़ावा देना था।",
+      "teaches": "संस्था के उद्देश्य को समझना",
+      "visual_action": "पुस्तक ऊपर उठती है और शब्द निकलते हैं",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "rise",
+          "label": "प्राच्य शिक्षा",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "स्मरण तकनीक लागू करना",
+      "visual_action": "गोलक पल्प करता है और वर्ष दिखाता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "sphere",
+          "action": "pulse",
+          "label": "1784",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: 1784।",
+      "speech": "याद रखने की ट्रिक: 1784।",
+      "teaches": "त्वरित स्मरण",
+      "visual_action": "स्थिर टेक्स्ट दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "map",
+          "action": "none",
+          "map_region": "india",
+          "markers": [
+            {
+              "at": [
+                88.3639,
+                22.5726
+              ],
+              "label": "कोलकाता"
+            }
+          ],
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    }
+  ]
+}
