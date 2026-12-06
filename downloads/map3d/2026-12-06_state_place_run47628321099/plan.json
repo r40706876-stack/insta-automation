@@ -1,0 +1,396 @@
+{
+ "template": "state_place",
+ "fps": 24,
+ "id": "dfd12d41ca",
+ "question": "जैन धर्म का तीर्थ स्थल-पालिताणा मंदिर निम्न में से किस राज्य में स्थित है?",
+ "exam_short": "RRB Group D 2022",
+ "options": [
+  "झारखंड",
+  "गुजरात",
+  "राजस्थान",
+  "कर्नाटक"
+ ],
+ "answer": 1,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "place": {
+  "name": "पालिताणा",
+  "at": [
+   71.823,
+   21.525
+  ],
+  "kind": "तीर्थ"
+ },
+ "credit": "नक्शा: datameet (MIT) · राज्य सीमाएँ सरलीकृत",
+ "scenes": [
+  {
+   "id": "teaser",
+   "seconds": 2.3,
+   "title": "3D नक्शे पर पूरा समझो",
+   "speak": "नक्शे पर देखिए, पूरा समझ आएगा —",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 27.6,
+    "tilt": 46,
+    "yaw": -22,
+    "from_tilt": 64,
+    "from_span": 40
+   },
+   "actions": [
+    {
+     "type": "build",
+     "t": 0,
+     "dur": 0.7
+    },
+    {
+     "type": "state_on",
+     "name": "Jharkhand",
+     "color": "#ff7a45",
+     "t": 0.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Jharkhand",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#4ade80",
+     "t": 0.44999999999999996,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Gujarat",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Rajasthan",
+     "color": "#c084fc",
+     "t": 0.6,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Rajasthan",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Karnataka",
+     "color": "#38bdf8",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Karnataka",
+     "t": 1.3
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "hook",
+   "seconds": 4.38,
+   "title": "जैन धर्म का तीर्थ स्थल-पालिताणा मंदिर निम्न में से किस राज्य में स्थित है?",
+   "speak": "जैन धर्म का तीर्थ स्थल-पालिताणा मंदिर निम्न में से किस राज्य में स्थित है?",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 34
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "पालिताणा",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "color": "#ff5a5a",
+     "t": 0.9,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "seconds": 5.2,
+   "title": "पालिताणा किस राज्य में है?",
+   "speak": "झारखंड, गुजरात, राजस्थान या कर्नाटक? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 30
+   },
+   "actions": [
+    {
+     "type": "state_on",
+     "name": "Jharkhand",
+     "color": "#ff7a45",
+     "t": 0.2,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#4ade80",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Rajasthan",
+     "color": "#c084fc",
+     "t": 1.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Karnataka",
+     "color": "#38bdf8",
+     "t": 1.85,
+     "raise": 1.5,
+     "glow": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "A  झारखंड",
+     "at": [
+      85.91,
+      23.663
+     ],
+     "color": "#ff7a45",
+     "t": 0.45,
+     "kind": "state"
+    },
+    {
+     "text": "B  गुजरात",
+     "at": [
+      71.781,
+      22.499
+     ],
+     "color": "#4ade80",
+     "t": 1.0,
+     "kind": "state"
+    },
+    {
+     "text": "C  राजस्थान",
+     "at": [
+      75.226,
+      26.038
+     ],
+     "color": "#c084fc",
+     "t": 1.55,
+     "kind": "state"
+    },
+    {
+     "text": "D  कर्नाटक",
+     "at": [
+      76.574,
+      15.04
+     ],
+     "color": "#38bdf8",
+     "t": 2.1,
+     "kind": "state"
+    },
+    {
+     "text": "पालिताणा",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: B  गुजरात",
+   "sub": "पालिताणा — गुजरात में",
+   "speak": "सही उत्तर है — गुजरात। पालिताणा, गुजरात में है।",
+   "cam": {
+    "center": [
+     71.28,
+     22.020000000000003
+    ],
+    "span": 9.18,
+    "tilt": 38
+   },
+   "actions": [
+    {
+     "type": "state_off",
+     "name": "Jharkhand",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Rajasthan",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Karnataka",
+     "t": 0.1
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#ffc93c",
+     "t": 0.3,
+     "raise": 1.65,
+     "glow": 0.5
+    },
+    {
+     "type": "ripple",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "t": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "पालिताणा",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    },
+    {
+     "text": "गुजरात",
+     "at": [
+      71.781,
+      22.499
+     ],
+     "color": "#ffd25c",
+     "t": 0.5,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "seconds": 6.28,
+   "title": "गुजरात — याद रखने का तरीका",
+   "sub": "जैन धर्म का तीर्थस्थल– पालिताणा मन्दिर गुजरात के भावनगर जिले में स्थित है।",
+   "sub2": "राजधानी: गांधीनगर",
+   "sub3": "तीर्थ: पालिताणा",
+   "speak": "जैन धर्म का तीर्थस्थल– पालिताणा मन्दिर गुजरात के भावनगर जिले में स्थित है। गुजरात की राजधानी गांधीनगर है।",
+   "cam": {
+    "center": [
+     71.28,
+     22.020000000000003
+    ],
+    "span": 10.098,
+    "tilt": 44,
+    "yaw": -12
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      72.636,
+      23.216
+     ],
+     "t": 0.9,
+     "color": "#3b82f6"
+    }
+   ],
+   "labels": [
+    {
+     "text": "पालिताणा",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    },
+    {
+     "text": "गांधीनगर (राजधानी)",
+     "at": [
+      72.636,
+      23.216
+     ],
+     "color": "#7eb6ff",
+     "t": 1.3,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 6.81,
+   "title": "याद रखो",
+   "sub": "पालिताणा : गुजरात",
+   "speak": "याद रखिए — पालिताणा, गुजरात। सही था तो कमेंट में लिखिए, और ऐसे ही नक्शे वाले सवालों के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "center": [
+     75.91149999999999,
+     20.525
+    ],
+    "span": 20,
+    "tilt": 40,
+    "yaw": 10
+   },
+   "actions": [],
+   "labels": [
+    {
+     "text": "पालिताणा",
+     "at": [
+      71.823,
+      21.525
+     ],
+     "color": "#ff5a5a",
+     "t": 0,
+     "kind": "pin"
+    }
+   ],
+   "end": true
+  }
+ ],
+ "subject": "History"
+}
