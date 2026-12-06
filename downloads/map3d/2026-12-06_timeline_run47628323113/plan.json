@@ -1,0 +1,318 @@
+{
+ "template": "timeline",
+ "badge": "MinuteMe 3D टाइमलाइन",
+ "fps": 24,
+ "id": "566967da6a",
+ "question": "निम्नलिखित में से किस वर्ष में भारतीय टोल अधिनियम पारित किया गया था?",
+ "exam_short": "RRB Group D 2022",
+ "options": [
+  "1851",
+  "1861",
+  "1853",
+  "1864"
+ ],
+ "answer": 0,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "years": [
+  1851,
+  1861,
+  1853,
+  1864
+ ],
+ "answer_year": 1851,
+ "anchors": [
+  {
+   "year": 1829,
+   "label": "सती प्रथा पर रोक"
+  },
+  {
+   "year": 1853,
+   "label": "भारत में पहली रेल"
+  }
+ ],
+ "chain": [
+  1829,
+  1851,
+  1853
+ ],
+ "slots_opt": {
+  "0": 0,
+  "2": 1,
+  "1": 2,
+  "3": 3
+ },
+ "credit": "MinuteMe GS · PYQ RRB Group D 2022",
+ "scenes": [
+  {
+   "id": "hook",
+   "seconds": 4.73,
+   "title": "निम्नलिखित में से किस वर्ष में भारतीय टोल अधिनियम पारित किया गया था?",
+   "speak": "निम्नलिखित में से किस वर्ष में भारतीय टोल अधिनियम पारित किया गया था?",
+   "cam": {
+    "z": 2.5,
+    "span": 8.0,
+    "elev": 4,
+    "yaw": -28,
+    "from_yaw": -70,
+    "from_span": 13
+   },
+   "actions": [
+    {
+     "type": "pole",
+     "t": 0,
+     "dur": 0.9
+    },
+    {
+     "type": "plate_in",
+     "i": 0,
+     "t": 0.5
+    },
+    {
+     "type": "plate_in",
+     "i": 2,
+     "t": 0.6799999999999999
+    },
+    {
+     "type": "plate_in",
+     "i": 1,
+     "t": 0.86
+    },
+    {
+     "type": "plate_in",
+     "i": 3,
+     "t": 1.04
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 9.57,
+   "title": "सही वर्ष कौन-सा?",
+   "speak": "1851, 1861, 1853 या 1864? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "z": 2.5,
+    "span": 7.4,
+    "elev": 6,
+    "yaw": 18
+   },
+   "actions": [],
+   "labels": [
+    {
+     "text": "A",
+     "plate": 0,
+     "color": "#ff7a45",
+     "t": 0.2,
+     "kind": "letter"
+    },
+    {
+     "text": "C",
+     "plate": 2,
+     "color": "#c084fc",
+     "t": 0.5,
+     "kind": "letter"
+    },
+    {
+     "text": "B",
+     "plate": 1,
+     "color": "#4ade80",
+     "t": 0.8,
+     "kind": "letter"
+    },
+    {
+     "text": "D",
+     "plate": 3,
+     "color": "#38bdf8",
+     "t": 1.0999999999999999,
+     "kind": "letter"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: A  1851",
+   "sub": "",
+   "speak": "सही उत्तर है — 1851।",
+   "cam": {
+    "z": 2.5,
+    "span": 6.4,
+    "elev": 2,
+    "yaw": -10
+   },
+   "actions": [
+    {
+     "type": "focus",
+     "i": 0,
+     "t": 0.15
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "trick",
+   "seconds": 5.02,
+   "title": "याद रखने की ट्रिक",
+   "sub": "1829 में सती प्रथा पर रोक",
+   "speak": "याद रखने की ट्रिक — 1829 में सती प्रथा पर रोक।",
+   "cam": {
+    "z": 0,
+    "focus_year": 1829,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 16
+   },
+   "actions": [
+    {
+     "type": "chain",
+     "t": 0.1
+    },
+    {
+     "type": "anchor_in",
+     "year": 1829,
+     "t": 0.4
+    },
+    {
+     "type": "dot_at",
+     "year": 1829,
+     "t": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "text": "सती प्रथा पर रोक",
+     "year": 1829,
+     "color": "#d9e6f2",
+     "t": 0.8,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "seconds": 3.92,
+   "title": "+22 साल",
+   "sub": "1829 में सती प्रथा पर रोक, 22 साल बाद 1851",
+   "speak": "22 साल बाद, 1851।",
+   "counter": [
+    1829,
+    1851
+   ],
+   "cam": {
+    "z": 0,
+    "focus_year": 1851,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "travel",
+     "from": 1829,
+     "to": 1851,
+     "t": 0.1,
+     "dur": 1.1,
+     "keep": true
+    },
+    {
+     "type": "pulse",
+     "year": 1851,
+     "t": 1.2
+    }
+   ],
+   "labels": [
+    {
+     "text": "सती प्रथा पर रोक",
+     "year": 1829,
+     "color": "#d9e6f2",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "यह सवाल  +22",
+     "year": 1851,
+     "color": "#ffd25c",
+     "t": 1.2,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "seconds": 4.06,
+   "title": "+2 साल",
+   "sub": "1829 में सती प्रथा पर रोक, उसके 22 साल बाद 1851, फिर 1853 में भारत में पहली रेल।",
+   "speak": "फिर 1853 में भारत में पहली रेल।",
+   "counter": [
+    1851,
+    1853
+   ],
+   "cam": {
+    "z": 0,
+    "focus_year": 1853,
+    "span": 6.8,
+    "elev": 9,
+    "yaw": 0
+   },
+   "actions": [
+    {
+     "type": "anchor_in",
+     "year": 1853,
+     "t": 0.1
+    },
+    {
+     "type": "travel",
+     "from": 1851,
+     "to": 1853,
+     "t": 0.5,
+     "dur": 1.1
+    }
+   ],
+   "labels": [
+    {
+     "text": "सती प्रथा पर रोक",
+     "year": 1829,
+     "color": "#d9e6f2",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "यह सवाल  +22",
+     "year": 1851,
+     "color": "#ffd25c",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "भारत में पहली रेल  +2",
+     "year": 1853,
+     "color": "#d9e6f2",
+     "t": 1.4,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 9.53,
+   "title": "याद रखो",
+   "sub": "1851",
+   "speak": "याद रखिए — 1851। सही था तो कमेंट में लिखिए, और रोज़ ऐसे PYQ के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "z": 2.5,
+    "span": 8.4,
+    "elev": 10,
+    "yaw": -20
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Polity"
+}
