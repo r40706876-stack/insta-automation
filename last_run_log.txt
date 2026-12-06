@@ -1,26 +1,26 @@
-[main b5cd02e] Record 3D reel publish attempt [skip ci]
+[main 950e1ef] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-06_state_place_run47628321099/publish_started.json
+ create mode 100644 downloads/map3d/2026-12-06_timeline_run47628323113/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3457 s for slot 2026-12-06T14:30:00Z
+waiting 3459 s for slot 2026-12-06T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17917389702568651
-  upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
-  IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgnEo1JvL8H/
-[main f4ab876] Save 3D reel Instagram receipt [skip ci]
- 2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-06_state_place_run47628321099/published.json
- create mode 100644 downloads/map3d/2026-12-06_state_place_run47628321099/reel.upload.json
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-PUBLISHED {"media_id": "18424633237153424", "published_utc": "2026-12-06T14:30:58.127522+00:00", "title": "जैन धर्म का तीर्थ स्थल-पालिताणा मंदिर निम्न में से किस राज्य में स्थित है?", "permalink": "https://www.instagram.com/reel/DgnEo1JvL8H/"}
+  IG container: 17917420764568651
+  upload try 1.1: HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  Upload fail -> naya container, Instagram-safe encoding ke saath
+Unrecognized option 'vsync'.
+Error splitting the argument list: Option not found
+  Dobara encode nahi hua: Command '['ffmpeg', '-y', '-v', 'error', '-i', 'downloads/map3d/2026-12-06_timeline_run47628323113/reel.mp4', '-c:v', 'l
+  IG container: 17917420980568651
+  upload try 2.1: HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+Traceback (most recent call last):
+  File "/home/runner/work/insta-automation/insta-automation/publish_3d_reel.py", line 84, in <module>
+    pid = e._upload_once(str(VIDEO), caption, 1200)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-automation/insta-automation/auto_poster.py", line 3117, in _upload_once
+    raise RuntimeError(f"IG upload fail: {up.status_code} {up.text[:200]}")
+RuntimeError: IG upload fail: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
