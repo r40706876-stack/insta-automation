@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "title": "CISF की स्थापना वर्ष",
+  "subject": "Traditional GK",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "a91845edeacab4b1180293853c66283c1c47a6570a79d73685c5965dcd175f3c",
+  "reference": {
+    "subject": "Traditional GK",
+    "subject_hi": "सामान्य ज्ञान",
+    "chapter": "अंतरिक्ष कार्यक्रम (Space Programme)",
+    "sub": "",
+    "question": "भारत में केंद्रीय औद्योगिक सुरक्षा बल की स्थापना किस वर्ष में हुई थी?",
+    "options": {
+      "a": "1970",
+      "b": "1989",
+      "c": "1990",
+      "d": "1969"
+    },
+    "answer": "d",
+    "exams": [
+      "RRB NTPC 04.02.2021 (Shift-I) Stage Ist"
+    ],
+    "explanation": "भारत में केन्द्रीय औद्यौगिक सुरक्षा बल (CISF) की स्थापना 10 मार्च 1969 में हुई थी इसकी स्थापना केन्द्रीय औद्यौगिक सुरक्षा बल अधिनियम 1968 के तहत की गयी थी। इसका मुख्यालय दिल्ली में है। ण्घ्एइ का मुख्य कार्य सरकारी कारखानों एवं सार्वजनिक औद्योगिक उपक्रमों, प्रतिष्ठित विरासत स्मारकों और दिल्ली मेट्रो को संरक्षण और सुरक्षा प्रदान करना है।",
+    "times_asked": 1,
+    "years": [
+      "2021"
+    ],
+    "id": "056c04351d",
+    "seq": 192
+  },
+  "experiment_format": "exam_trap",
+  "primary_objective": "share",
+  "series_next_topic": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है?",
+  "series_next_hash": "6641715ae5d4c0adb9039bf1758cae06a443c4ac08de85aa9b2235e39c716ad4",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: 1969।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "CISF की स्थापना का सही वर्ष याद रहेगा",
+    "cta": "चलो साथ में याद करें"
+  },
+  "share_reason": "दोस्त को परीक्षा में अक्सर पूछे जाने वाले सवाल का सही उत्तर याद रखने में मदद",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: 1970",
+        "B: 1969"
+      ],
+      "speech": "भारत में केंद्रीय औद्योगिक सुरक्षा बल की स्थापना किस वर्ष में हुई थी? जाल पहचानिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "सवाल पहचानना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "एक व्यक्ति स्क्रीन पर चलकर प्रश्न दिखाता है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: 1970",
+        "B: 1969"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प तुलना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "दो तीर स्क्रीन पर बाएँ‑दाएँ चलते हैं"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: 1969।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर देना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "एक व्यक्ति स्क्रीन पर चलकर 1969 दिखाता है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "इसका मुख्यालय दिल्ली में है।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "स्थान समझना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "एक व्यक्ति दिल्ली के मानचित्र पर निशान बढ़ाता है"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "स्मरण तकनीक",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "एक व्यक्ति किताब की ओर चलता है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: 1969।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण पुनरावृत्ति",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "स्थिर स्क्रीन पर टेक्स्ट दिखता है"
+      }
+    }
+  ]
+}
