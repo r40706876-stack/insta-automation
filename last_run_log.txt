@@ -1,26 +1,3 @@
-[main 0bab2ad] Record 3D reel publish attempt [skip ci]
- 1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-07_timeline_run47781162051/publish_started.json
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-waiting 3435 s for slot 2026-12-07T16:30:00Z
-Collab invitation requested: @ar_publication
-  IG container: 17917594992568651
-  upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
-  IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/Dgp3Kc4ytq7/
-[main 3f3e093] Save 3D reel Instagram receipt [skip ci]
- 2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-07_timeline_run47781162051/published.json
- create mode 100644 downloads/map3d/2026-12-07_timeline_run47781162051/reel.upload.json
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-error: cannot pull with rebase: You have unstaged changes.
-error: Please commit or stash them.
-PUBLISHED {"media_id": "18006341382031023", "published_utc": "2026-12-07T16:30:53.993859+00:00", "title": "निम्नलिखित में से किस वर्ष में भारतीय संग्रहालय अधिनियम पारित किया गया था?", "permalink": "https://www.instagram.com/reel/Dgp3Kc4ytq7/"}
+FORMAT: list
+List ke liye kaafi chhote sawal nahi -> loop format
+7 PYQ nahi bana; purana loop format band hai -> koi post nahi
