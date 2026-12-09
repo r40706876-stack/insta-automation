@@ -1,26 +1,26 @@
-[main 1029bd7] Record 3D reel publish attempt [skip ci]
+[main cd2e28e] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-09_river_place_run48261680845/publish_started.json
+ create mode 100644 downloads/map3d/2026-12-09_timeline_run48261684816/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3428 s for slot 2026-12-09T14:30:00Z
+waiting 3427 s for slot 2026-12-09T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17917848693568651
+  IG container: 17917861785568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DguzBSvSTC9/
-[main 2d47289] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/DgvAwTIINNN/
+[main 9108282] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-09_river_place_run48261680845/published.json
- create mode 100644 downloads/map3d/2026-12-09_river_place_run48261680845/reel.upload.json
+ create mode 100644 downloads/map3d/2026-12-09_timeline_run48261684816/published.json
+ create mode 100644 downloads/map3d/2026-12-09_timeline_run48261684816/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "18142875931756258", "published_utc": "2026-12-09T14:30:55.511901+00:00", "title": "पूर्णा और गिरना नदियाँ निम्न में से किस नदी प्रणाली की सहायक नदियाँ हैं?", "permalink": "https://www.instagram.com/reel/DguzBSvSTC9/"}
+PUBLISHED {"media_id": "18095733122212665", "published_utc": "2026-12-09T16:30:58.048622+00:00", "title": "भारत के संघीय न्यायालय ने किस वर्ष कार्य करना शुरु किया?", "permalink": "https://www.instagram.com/reel/DgvAwTIINNN/"}
