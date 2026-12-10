@@ -1,0 +1,320 @@
+{
+ "template": "state_place",
+ "fps": 24,
+ "id": "f62dc0d814",
+ "question": "खर्ची पूजा उत्सव व्यापक रूप से ____ राज्य में मनाया जाता है।",
+ "exam_short": "RRB Group D 2022",
+ "options": [
+  "उत्तराखंड",
+  "तेलंगाना",
+  "गुजरात",
+  "त्रिपुरा"
+ ],
+ "answer": 3,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "place": null,
+ "credit": "नक्शा: datameet (MIT) · राज्य सीमाएँ सरलीकृत",
+ "scenes": [
+  {
+   "id": "teaser",
+   "seconds": 2.11,
+   "title": "3D नक्शे पर पूरा समझो",
+   "speak": "नक्शे पर देखिए, पूरा समझ आएगा —",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 27.6,
+    "tilt": 46,
+    "yaw": -22,
+    "from_tilt": 64,
+    "from_span": 40
+   },
+   "actions": [
+    {
+     "type": "build",
+     "t": 0,
+     "dur": 0.7
+    },
+    {
+     "type": "state_on",
+     "name": "Uttarakhand",
+     "color": "#ff7a45",
+     "t": 0.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Uttarakhand",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Telangana",
+     "color": "#4ade80",
+     "t": 0.44999999999999996,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Telangana",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#c084fc",
+     "t": 0.6,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Gujarat",
+     "t": 1.3
+    },
+    {
+     "type": "state_on",
+     "name": "Tripura",
+     "color": "#38bdf8",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_off",
+     "name": "Tripura",
+     "t": 1.3
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "hook",
+   "seconds": 3.6,
+   "title": "खर्ची पूजा उत्सव व्यापक रूप से ____ राज्य में मनाया जाता है।",
+   "speak": "खर्ची पूजा उत्सव व्यापक रूप से किस राज्य में मनाया जाता है।",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 34
+   },
+   "actions": [],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 5.2,
+   "title": "सही राज्य कौन-सा?",
+   "speak": "उत्तराखंड, तेलंगाना, गुजरात या त्रिपुरा? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "center": [
+     82.4,
+     22.0
+    ],
+    "span": 30.0,
+    "tilt": 30
+   },
+   "actions": [
+    {
+     "type": "state_on",
+     "name": "Uttarakhand",
+     "color": "#ff7a45",
+     "t": 0.2,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Telangana",
+     "color": "#4ade80",
+     "t": 0.75,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Gujarat",
+     "color": "#c084fc",
+     "t": 1.3,
+     "raise": 1.5,
+     "glow": 0.35
+    },
+    {
+     "type": "state_on",
+     "name": "Tripura",
+     "color": "#38bdf8",
+     "t": 1.85,
+     "raise": 1.5,
+     "glow": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "A  उत्तराखंड",
+     "at": [
+      79.207,
+      30.101
+     ],
+     "color": "#ff7a45",
+     "t": 0.45,
+     "kind": "state"
+    },
+    {
+     "text": "B  तेलंगाना",
+     "at": [
+      79.006,
+      17.757
+     ],
+     "color": "#4ade80",
+     "t": 1.0,
+     "kind": "state"
+    },
+    {
+     "text": "C  गुजरात",
+     "at": [
+      71.781,
+      22.499
+     ],
+     "color": "#c084fc",
+     "t": 1.55,
+     "kind": "state"
+    },
+    {
+     "text": "D  त्रिपुरा",
+     "at": [
+      91.703,
+      23.717
+     ],
+     "color": "#38bdf8",
+     "t": 2.1,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: D  त्रिपुरा",
+   "sub": "",
+   "speak": "सही उत्तर है — त्रिपुरा।",
+   "cam": {
+    "center": [
+     91.74,
+     23.330000000000002
+    ],
+    "span": 7,
+    "tilt": 38
+   },
+   "actions": [
+    {
+     "type": "state_off",
+     "name": "Uttarakhand",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Telangana",
+     "t": 0.1
+    },
+    {
+     "type": "state_off",
+     "name": "Gujarat",
+     "t": 0.1
+    },
+    {
+     "type": "state_on",
+     "name": "Tripura",
+     "color": "#ffc93c",
+     "t": 0.3,
+     "raise": 1.65,
+     "glow": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "text": "त्रिपुरा",
+     "at": [
+      91.703,
+      23.717
+     ],
+     "color": "#ffd25c",
+     "t": 0.5,
+     "kind": "state"
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "seconds": 6.17,
+   "title": "त्रिपुरा — याद रखने का तरीका",
+   "sub": "इस पूजा के दौरान त्रिपुरा के लोगों के राजवंश के चौदह देवताओं की पूजा की जाती है।",
+   "sub2": "राजधानी: अगरतला",
+   "sub3": "",
+   "speak": "इस पूजा के दौरान त्रिपुरा के लोगों के राजवंश के चौदह देवताओं की पूजा की जाती है। त्रिपुरा की राजधानी अगरतला है।",
+   "cam": {
+    "center": [
+     91.74,
+     23.330000000000002
+    ],
+    "span": 7.700000000000001,
+    "tilt": 44,
+    "yaw": -12
+   },
+   "actions": [
+    {
+     "type": "pin",
+     "at": [
+      91.286,
+      23.831
+     ],
+     "t": 0.9,
+     "color": "#3b82f6"
+    }
+   ],
+   "labels": [
+    {
+     "text": "अगरतला (राजधानी)",
+     "at": [
+      91.286,
+      23.831
+     ],
+     "color": "#7eb6ff",
+     "t": 1.3,
+     "kind": "pin"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 6.18,
+   "title": "याद रखो",
+   "sub": "त्रिपुरा",
+   "speak": "याद रखिए — त्रिपुरा। सही था तो कमेंट में लिखिए, और ऐसे ही नक्शे वाले सवालों के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "center": [
+     85.8515,
+     22.717
+    ],
+    "span": 20,
+    "tilt": 40,
+    "yaw": 10
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Traditional GK"
+}
