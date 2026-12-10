@@ -1,0 +1,10 @@
+{
+  "safe_to_publish": false,
+  "blocking_reasons": [
+    "unverified visual_relevance",
+    "unverified hindi_readable",
+    "unverified pronunciation_correct"
+  ],
+  "sha256": "c742a3904fa46a1b2406e5e8402bb7f420aec0aaa53227bf084247d45996f8c5",
+  "version": "rendered_release_v1"
+}

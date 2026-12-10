@@ -1,0 +1,45 @@
+{
+  "answer_correct": true,
+  "visual_relevance": false,
+  "hindi_readable": false,
+  "pronunciation_correct": false,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "Corrupted text glyph 'ज्ञ्' appears onscreen instead of the percentage symbol.",
+    "Narration pronounces the corrupted glyph as 'जान्या' instead of percent.",
+    "3D visual elements consist of generic moving assets without conceptual relevance."
+  ],
+  "observed_answer": "B: पाँचवी पंचवर्षीय योजना",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Question card displays two options without an explanatory scene visual."
+    },
+    {
+      "scene": 2,
+      "observation": "A 2-second countdown timer runs over the quiz layout."
+    },
+    {
+      "scene": 3,
+      "observation": "A 3D book model appears revealing 'पाँचवी पंचवर्षीय योजना'."
+    },
+    {
+      "scene": 4,
+      "observation": "A generic rotating gear is shown while on-screen text and audio read corrupted glyphs '4.4ज्ञ्' as 'जान्या'."
+    },
+    {
+      "scene": 5,
+      "observation": "A 3D character walks across a generic blue platform with a 'वर्तमान' label."
+    },
+    {
+      "scene": 6,
+      "observation": "Revision card displays text summarizing the trick above a book model with WhatsApp contact banner."
+    }
+  ],
+  "sha256": "c742a3904fa46a1b2406e5e8402bb7f420aec0aaa53227bf084247d45996f8c5",
+  "reviewer": "gemini-3.8-flash / actual rendered video and audio",
+  "reviewed_at": "2026-12-10T01:50:14.466703+00:00",
+  "review_type": "automated_multimodal"
+}
