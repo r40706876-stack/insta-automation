@@ -1,26 +1,26 @@
-[main c7aedd3] Record 3D reel publish attempt [skip ci]
+[main e7f6687] Record 3D reel publish attempt [skip ci]
  1 file changed, 4 insertions(+)
- create mode 100644 downloads/map3d/2026-12-10_state_place_run48505437583/publish_started.json
+ create mode 100644 downloads/map3d/2026-12-10_timeline_run48505441982/publish_started.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-waiting 3417 s for slot 2026-12-10T14:30:00Z
+waiting 3339 s for slot 2026-12-10T16:30:00Z
 Collab invitation requested: @ar_publication
-  IG container: 17917963860568651
+  IG container: 17917975947568651
   upload try 1.1: HTTP 200 {"success":true,"message":"Upload Successful."}
   IG processing: FINISHED
-  LIVE: https://www.instagram.com/reel/DgxX0LNhUSi/
-[main 5f1d518] Save 3D reel Instagram receipt [skip ci]
+  LIVE: https://www.instagram.com/reel/DgxljHvqpvt/
+[main 8a43620] Save 3D reel Instagram receipt [skip ci]
  2 files changed, 7 insertions(+)
- create mode 100644 downloads/map3d/2026-12-10_state_place_run48505437583/published.json
- create mode 100644 downloads/map3d/2026-12-10_state_place_run48505437583/reel.upload.json
+ create mode 100644 downloads/map3d/2026-12-10_timeline_run48505441982/published.json
+ create mode 100644 downloads/map3d/2026-12-10_timeline_run48505441982/reel.upload.json
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
-PUBLISHED {"media_id": "18158227825542022", "published_utc": "2026-12-10T14:30:56.461879+00:00", "title": "खर्ची पूजा उत्सव व्यापक रूप से ___ राज्य में मनाया जाता है।", "permalink": "https://www.instagram.com/reel/DgxX0LNhUSi/"}
+PUBLISHED {"media_id": "17971801044213825", "published_utc": "2026-12-10T16:30:59.347812+00:00", "title": "राज्यों की परिषद (राज्य सभा) पहली बार कब गठित की गई थी?", "permalink": "https://www.instagram.com/reel/DgxljHvqpvt/"}
