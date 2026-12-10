@@ -1,0 +1,258 @@
+{
+ "template": "timeline",
+ "badge": "MinuteMe 3D टाइमलाइन",
+ "fps": 24,
+ "id": "f785003a77",
+ "question": "राज्यों की परिषद (राज्य सभा) पहली बार कब गठित की गई थी?",
+ "exam_short": "RRB Group - D : 29/09/20",
+ "options": [
+  "7 मई 1951",
+  "26 जनवरी 1950",
+  "3 अप्रैल 1952",
+  "15 अगस्त 1947"
+ ],
+ "answer": 2,
+ "option_colors": [
+  "#ff7a45",
+  "#4ade80",
+  "#c084fc",
+  "#38bdf8"
+ ],
+ "years": [
+  1951,
+  1950,
+  1952,
+  1947
+ ],
+ "answer_year": 1952,
+ "anchors": [
+  {
+   "year": 1951,
+   "label": "पहली पंचवर्षीय योजना"
+  }
+ ],
+ "chain": [
+  1951,
+  1952
+ ],
+ "slots_opt": {
+  "3": 0,
+  "1": 1,
+  "0": 2,
+  "2": 3
+ },
+ "credit": "MinuteMe GS · PYQ RRB Group - D : 29/09/20",
+ "scenes": [
+  {
+   "id": "hook",
+   "seconds": 4.44,
+   "title": "राज्यों की परिषद (राज्य सभा) पहली बार कब गठित की गई थी?",
+   "speak": "राज्यों की परिषद (राज्य सभा) पहली बार कब गठित की गई थी?",
+   "cam": {
+    "z": 2.5,
+    "span": 8.0,
+    "elev": 4,
+    "yaw": -28,
+    "from_yaw": -70,
+    "from_span": 13
+   },
+   "actions": [
+    {
+     "type": "pole",
+     "t": 0,
+     "dur": 0.9
+    },
+    {
+     "type": "plate_in",
+     "i": 3,
+     "t": 0.5
+    },
+    {
+     "type": "plate_in",
+     "i": 1,
+     "t": 0.6799999999999999
+    },
+    {
+     "type": "plate_in",
+     "i": 0,
+     "t": 0.86
+    },
+    {
+     "type": "plate_in",
+     "i": 2,
+     "t": 1.04
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "options",
+   "seconds": 6.06,
+   "title": "सही वर्ष कौन-सा?",
+   "speak": "1951, 1950, 1952 या 1947? कमेंट में जवाब लिखिए!",
+   "cam": {
+    "z": 2.5,
+    "span": 7.4,
+    "elev": 6,
+    "yaw": 18
+   },
+   "actions": [],
+   "labels": [
+    {
+     "text": "D",
+     "plate": 3,
+     "color": "#38bdf8",
+     "t": 0.2,
+     "kind": "letter"
+    },
+    {
+     "text": "B",
+     "plate": 1,
+     "color": "#4ade80",
+     "t": 0.5,
+     "kind": "letter"
+    },
+    {
+     "text": "A",
+     "plate": 0,
+     "color": "#ff7a45",
+     "t": 0.8,
+     "kind": "letter"
+    },
+    {
+     "text": "C",
+     "plate": 2,
+     "color": "#c084fc",
+     "t": 1.0999999999999999,
+     "kind": "letter"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "seconds": 4.2,
+   "title": "सही उत्तर: C  3 अप्रैल 1952",
+   "sub": "",
+   "speak": "सही उत्तर है — 3 अप्रैल 1952।",
+   "cam": {
+    "z": 2.5,
+    "span": 6.4,
+    "elev": 2,
+    "yaw": -10
+   },
+   "actions": [
+    {
+     "type": "focus",
+     "i": 2,
+     "t": 0.15
+    }
+   ],
+   "labels": []
+  },
+  {
+   "id": "trick",
+   "seconds": 4.43,
+   "title": "याद रखने की ट्रिक",
+   "sub": "1951 में पहली पंचवर्षीय योजना",
+   "speak": "याद रखने की ट्रिक — 1951 में पहली पंचवर्षीय योजना।",
+   "cam": {
+    "z": 0,
+    "focus_year": 1951,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 16
+   },
+   "actions": [
+    {
+     "type": "chain",
+     "t": 0.1
+    },
+    {
+     "type": "anchor_in",
+     "year": 1951,
+     "t": 0.4
+    },
+    {
+     "type": "dot_at",
+     "year": 1951,
+     "t": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "text": "पहली पंचवर्षीय योजना",
+     "year": 1951,
+     "color": "#d9e6f2",
+     "t": 0.8,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "seconds": 3.0,
+   "title": "+1 साल",
+   "sub": "1951 में पहली पंचवर्षीय योजना, अगले ही साल 1952।",
+   "speak": "अगले ही साल, 1952।",
+   "counter": [
+    1951,
+    1952
+   ],
+   "cam": {
+    "z": 0,
+    "focus_year": 1952,
+    "span": 6.2,
+    "elev": 8,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "travel",
+     "from": 1951,
+     "to": 1952,
+     "t": 0.1,
+     "dur": 1.1,
+     "keep": true
+    },
+    {
+     "type": "pulse",
+     "year": 1952,
+     "t": 1.2
+    }
+   ],
+   "labels": [
+    {
+     "text": "पहली पंचवर्षीय योजना",
+     "year": 1951,
+     "color": "#d9e6f2",
+     "t": 0,
+     "kind": "anchor"
+    },
+    {
+     "text": "यह सवाल  +1",
+     "year": 1952,
+     "color": "#ffd25c",
+     "t": 1.2,
+     "kind": "anchor"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "seconds": 6.69,
+   "title": "याद रखो",
+   "sub": "3 अप्रैल 1952",
+   "speak": "याद रखिए — 1952। सही था तो कमेंट में लिखिए, और रोज़ ऐसे PYQ के लिए फ़ॉलो कीजिए।",
+   "cam": {
+    "z": 2.5,
+    "span": 8.4,
+    "elev": 10,
+    "yaw": -20
+   },
+   "actions": [],
+   "labels": [],
+   "end": true
+  }
+ ],
+ "subject": "Polity"
+}
