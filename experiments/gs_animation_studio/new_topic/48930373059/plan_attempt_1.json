@@ -1,0 +1,232 @@
+{
+  "title": "एशियाटिक सोसायटी ऑफ बंगाल की स्थापना वर्ष",
+  "subject": "इतिहास",
+  "topic_key": "ashiatik_society_establishment_year",
+  "share_reason": "दोस्त को अक्सर विकल्पों में भ्रम होता है, सही वर्ष याद रखने से अंक बढ़ते हैं",
+  "recall": "याद रखने की ट्रिक: 1784।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही वर्ष 1784 याद रखकर अंक बढ़ाएँ",
+    "cta": "अब साथ में याद करें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी? जाल पहचानिए।",
+      "teaches": "प्रश्न पहचानना",
+      "visual_action": "व्यक्ति प्रश्न बोर्ड की ओर चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "obj0",
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "to": [
+            0.5,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ],
+      "hook_question": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी?",
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "व्यक्ति दो विकल्प बोर्डों के बीच चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "obj0",
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "to": [
+            0.5,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: 1784।",
+      "speech": "सही उत्तर है: 1784।",
+      "teaches": "सही वर्ष पहचानना",
+      "visual_action": "कैलेंडर पन्ना ऊपर उठता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "rise",
+          "id": "obj0",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            1.2
+          ],
+          "label": "",
+          "color": "#59c7c5",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "इस संस्था की स्थापना का उद्देश्य",
+      "speech": "इस संस्था की स्थापना का उद्देश्य प्राच्य शिक्षा को बढ़ावा देना था।",
+      "teaches": "उद्देश्य समझना",
+      "visual_action": "व्यक्ति फोर्ट विलियम कॉलेज की ओर चलता है, दरवाज़ा खुलता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "obj0",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -0.2,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "kind": "building",
+          "action": "none",
+          "id": "obj1",
+          "pos": [
+            0.8,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#b1a4d3",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "स्मरण तकनीक",
+      "visual_action": "बॉक्स 1784 अंक पर घूमता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "box",
+          "action": "spin",
+          "id": "obj0",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#59c7c5",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: 1784।",
+      "speech": "याद रखने की ट्रिक: 1784।",
+      "teaches": "स्मरण पुनरावृत्ति",
+      "visual_action": "रिवीजन कार्ड दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "id": "obj0",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "label": "",
+          "color": "#59c7c5",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}
