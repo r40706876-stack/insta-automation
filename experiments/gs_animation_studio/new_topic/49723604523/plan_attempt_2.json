@@ -1,0 +1,238 @@
+{
+  "title": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति",
+  "subject": "भूगोल",
+  "topic_key": "duniya_ke_sabse_bade_railway_me_bharatiya_railway_ki_sthiti",
+  "share_reason": "परीक्षा में विकल्प भ्रमित होते हैं, सही उत्तर याद रखें",
+  "recall": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही विकल्प अहमदाबाद‑मुंबई को याद रखें",
+    "cta": "दोस्त को बताओ और साथ पढ़ो"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? नक्शा देखिए।",
+      "teaches": "प्रश्न पहचान",
+      "visual_action": "ट्रेन अहमदाबाद से मुंबई की ओर चलती है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "label": "ट्रेन",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "दो तीर घुमते हैं",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "सूरत‑मुंबई",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "अहमदाबाद‑मुंबई",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "speech": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "teaches": "सही उत्तर दिखाना",
+      "visual_action": "नक्शे पर मार्ग ट्रेस किया गया",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              72.57,
+              23.03
+            ],
+            [
+              72.88,
+              19.07
+            ]
+          ],
+          "label": "मार्ग",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "(12ii) जल परिवहन (Water Transport)।",
+      "speech": "(12ii) जल परिवहन (Water Transport)।",
+      "teaches": "तथ्य समझाना",
+      "visual_action": "ट्रेन तेज़ी से चलती है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "label": "बुलेट ट्रेन",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "भ्रम दूर करना",
+      "visual_action": "गलत तीर दूर हटता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "move",
+          "label": "सूरत‑मुंबई",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: अहमदाबाद और",
+      "speech": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+      "teaches": "स्मरण शक्ति",
+      "visual_action": "स्मरण कार्ड दिखाया गया",
+      "setting": "institution",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "label": "स्मरण कार्ड",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "title": "Dunia ke sabse bade railway me Bharatiya railway ki sthiti",
+  "subject": "Bhugol",
+  "topic_key": "duniya_ke_sabse_bade_railway_me_bharatiya_railway_ki_sthiti",
+  "share_reason": "Pariksha me aksar vikalp bhramit hote hain, sahi uttar yaad rakhen",
+  "recall": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "Pariksha ki taiyari karne wale mitr",
+    "benefit": "Sahi vikalp Ahmedabad-Mumbai ko yaad rakhen",
+    "cta": "Dost ko batao aur saath padho"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? नक्शा देखिए।",
+      "teaches": "Prashn pehchanana",
+      "visual_action": "Train Ahmedabad se Mumbai ki ore chalti hai",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "label": "Train",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "Vikalp tulna",
+      "visual_action": "Do vikalpon par tir ghumte hain",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "A: Surat-Mumbai",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "B: Ahmedabad-Mumbai",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "speech": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "teaches": "Sahi uttar pehchanana",
+      "visual_action": "Sahi marg ko trace kiya gaya",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              72.57,
+              23.03
+            ],
+            [
+              72.88,
+              19.07
+            ]
+          ],
+          "label": "Sahi marg",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "(12ii) जल परिवहन (Water Transport)।",
+      "speech": "(12ii) जल परिवहन (Water Transport)।",
+      "teaches": "Bullet train kaaran",
+      "visual_action": "Train tezi se chalti hai, bullet train darshati hai",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "label": "Bullet train",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "Pariksha me yaad rakhna",
+      "visual_action": "Galt vikalp door dhakela jaata hai",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "move",
+          "label": "Galt vikalp",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: अहमदाबाद और",
+      "speech": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+      "teaches": "Smran shakti",
+      "visual_action": "Smran card dikhaaya gaya",
+      "setting": "institution",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "label": "Smran card",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}
