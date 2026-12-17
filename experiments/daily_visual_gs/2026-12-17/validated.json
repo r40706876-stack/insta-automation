@@ -1,0 +1,9 @@
+{
+  "renderer_version": "rich_3d_v1",
+  "date": "2026-12-17",
+  "sha256": "6807c6b7d61518d69cbf81936436863679a7032bd69c02e8f2617af67b7fb51a",
+  "duration": 29.25,
+  "voice": "Edge / Swara female fallback",
+  "studio_output": "experiments/gs_animation_studio/new_topic/50111488874",
+  "built_on_github": true
+}

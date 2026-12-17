@@ -1,0 +1,43 @@
+{
+  "answer_correct": true,
+  "visual_relevance": false,
+  "hindi_readable": true,
+  "pronunciation_correct": true,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "The 3D visuals consist of generic shapes (a book model, a walking avatar, an arrow) rather than visually explaining the historical facts, Sir William Jones, or Oriental education (प्राच्य शिक्षा)."
+  ],
+  "observed_answer": "A (1784)",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Displays question on screen regarding the founding year of Asiatic Society of Bengal by Sir William Jones with options 1784 and 1884."
+    },
+    {
+      "scene": 2,
+      "observation": "Countdown timer runs from 2s to 1s asking the viewer to select A or B."
+    },
+    {
+      "scene": 3,
+      "observation": "Answer '1784' is revealed with a 3D arrow animation."
+    },
+    {
+      "scene": 4,
+      "observation": "Explanation text regarding promoting Oriental education appears with a generic 3D book asset."
+    },
+    {
+      "scene": 5,
+      "observation": "Text and audio discuss common exam errors while showing a generic 3D avatar walking."
+    },
+    {
+      "scene": 6,
+      "observation": "Revision card frame shows the key year 1784 along with contact info for notes."
+    }
+  ],
+  "sha256": "6807c6b7d61518d69cbf81936436863679a7032bd69c02e8f2617af67b7fb51a",
+  "reviewer": "gemini-3.6-flash / actual rendered video and audio",
+  "reviewed_at": "2026-12-17T17:32:13.161797+00:00",
+  "review_type": "automated_multimodal"
+}

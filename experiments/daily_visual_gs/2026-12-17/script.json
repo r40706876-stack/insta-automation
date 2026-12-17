@@ -1,0 +1,133 @@
+{
+  "ok": true,
+  "title": "एशियाटिक सोसायटी ऑफ बंगाल की स्थापना वर्ष",
+  "subject": "History",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "74a63257b5fae88f05ed6b2b201f6374a6165d014d100432a42ffffe4e08c3e1",
+  "reference": {
+    "subject": "History",
+    "subject_hi": "इतिहास",
+    "chapter": "सामाजिक एवं धार्मिक आंदोलन (Social and Religious Movements)",
+    "sub": "",
+    "question": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी?",
+    "options": {
+      "a": "1884",
+      "b": "1748",
+      "c": "1784",
+      "d": "1848"
+    },
+    "answer": "c",
+    "exams": [
+      "RRB Group-D 12-10-2018 (Shift-I)",
+      "RRB Group-D 28-09-2018 (Shift-I)",
+      "RRB Group-D 28-09-2018 (Shift-III)"
+    ],
+    "explanation": "‘एशियाटिक सोसायटी ऑफ बंगाल’ की स्थापना 15 जनवरी, 1784 को विलियम जोंस ने कोलकाता स्थित फोर्ट विलियम कालेज में की थी। इस संस्था की स्थापना का उद्देश्य प्राच्य शिक्षा को बढ़ावा देना था।",
+    "times_asked": 3,
+    "years": [
+      "2018"
+    ],
+    "id": "2b18e2cca7",
+    "seq": 34
+  },
+  "experiment_format": "visual_mystery",
+  "primary_objective": "save",
+  "series_next_topic": "________खिलजी वंश का प्रथम शासक था।",
+  "series_next_hash": "284669b8dff6b710a6a7d60413a380762cf5eaa5224228c162c67e9e42c50b53",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: 1784।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "GS परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सही वर्ष 1784 याद रहेगा",
+    "cta": "अब साथ में याद करो"
+  },
+  "share_reason": "दो विकल्पों में भ्रम दूर करके परीक्षा में तेज़ उत्तर",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ],
+      "speech": "सर विलियम जोन्स ने ‘‘एशियाटिक सोसायटी ऑफ बंगाल’’ की स्थापना किस वर्ष में की थी? दृश्य देखिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "प्रश्न पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "व्यक्ति फोर्ट विलियम कॉलेज की ओर चलता है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: 1784",
+        "B: 1884"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प विचार",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "दो बॉक्स 1784 और 1884 ऊपर उठते हैं"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: 1784।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "तीर 1784 की ओर घूमता है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "इस संस्था की स्थापना का उद्देश्य प्राच्य शिक्षा को बढ़ावा देना था।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "उद्देश्य समझना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "किताब ऊपर उठती है, उद्देश्य दर्शाती"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "स्मरण तकनीक",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "व्यक्ति दो पुस्तकों के बीच चलता है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: 1784।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण पुनरावृत्ति",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "पाठ्य सामग्री स्थिर दिखती है"
+      }
+    }
+  ]
+}
