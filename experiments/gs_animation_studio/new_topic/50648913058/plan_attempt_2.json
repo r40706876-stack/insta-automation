@@ -1,0 +1,283 @@
+{
+  "pyq_challenge": true,
+  "recall": "याद रखने की ट्रिक: उद्योग।",
+  "title": "दूसरी पंचवर्षीय योजना में उद्योग का फोकस",
+  "subject": "अर्थशास्त्र",
+  "topic_key": "dusri_panchvarshiya_yojana_udyog",
+  "share_reason": "परीक्षा में अक्सर उद्योग को गलत समझा जाता है",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी कर रहे मित्र",
+    "benefit": "उद्योग पर ज़ोर समझ कर अंक बढ़ाएँ",
+    "cta": "इसे अपने दोस्त को भेजें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दूसरी पंचवर्षीय योजना में, इनमें से किस क्षेत्र पर सर्वाधिक जोर दिया गया था? जाल पहचानिए।",
+      "teaches": "प्रश्न की पहचान",
+      "visual_action": "व्यक्ति दो विकल्पों के बीच चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "obj0",
+          "label": "विकल्प",
+          "to": [
+            0.5,
+            0,
+            0
+          ],
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ],
+      "hook_question": "दूसरी पंचवर्षीय योजना में, इनमें से किस क्षेत्र पर सर्वाधिक जोर दिया गया था?",
+      "quiz_options": [
+        "A: उद्योग",
+        "B: ऊर्जा"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्पों की तुलना",
+      "visual_action": "दो गियर घूमते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "gear",
+          "action": "spin",
+          "id": "obj1",
+          "label": "उद्योग",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "gear",
+          "action": "spin",
+          "id": "obj2",
+          "label": "ऊर्जा",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: उद्योग",
+        "B: ऊर्जा"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: उद्योग।",
+      "speech": "सही उत्तर है: उद्योग।",
+      "teaches": "सही उत्तर की पुष्टि",
+      "visual_action": "व्यक्ति उद्योग गियर की ओर बढ़ता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "move",
+          "id": "obj3",
+          "label": "उत्तरदाता",
+          "to": [
+            0.5,
+            0,
+            0
+          ],
+          "color": "#f4e7bf",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "kind": "gear",
+          "action": "none",
+          "id": "obj4",
+          "label": "उद्योग",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "यह योजना पी।",
+      "speech": "यह योजना पी।",
+      "teaches": "उद्योग पर ज़ोर का कारण",
+      "visual_action": "पिस्टन ऊपर-नीचे चलता है, गियर घूमता है",
+      "setting": "laboratory",
+      "objects": [
+        {
+          "kind": "piston",
+          "action": "move",
+          "id": "obj5",
+          "label": "उत्पादन",
+          "to": [
+            -0.5,
+            0,
+            0
+          ],
+          "color": "#59c7c5",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "gear",
+          "action": "spin",
+          "id": "obj6",
+          "label": "उद्योग",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "सामान्य भ्रम स्पष्ट",
+      "visual_action": "सिक्का फैक्ट्री की ओर चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "coin",
+          "action": "move",
+          "id": "obj7",
+          "label": "सिक्का",
+          "to": [
+            -0.5,
+            0,
+            0
+          ],
+          "color": "#f5bd3d",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "building",
+          "action": "none",
+          "id": "obj8",
+          "label": "फैक्ट्री",
+          "color": "#b1a4d3",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: उद्योग।",
+      "speech": "याद रखने की ट्रिक: उद्योग।",
+      "teaches": "स्मरण",
+      "visual_action": "स्मरण कार्ड दिखाया जाता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "id": "obj9",
+          "label": "स्मरण",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}

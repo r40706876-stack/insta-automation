@@ -1,0 +1,9 @@
+Plan repair 1 script: Every scene needs a causal animated object, not a static poster
+Plan repair 2 Audit: ["Scene 4 explanation and speech are truncated mid-sentence ('यह योजना पी।')."]
+Plan repair 3 Audit: ['Options limited to two choices, original four-option question not fully represented', 'Explanation in ‘explain’ scene truncated and does not cite evidence about industry focus', 'Scene 4 (‘explain’) visual action loosely related, but textual explanation lacks supporting detail']
+Traceback (most recent call last):
+  File "/home/runner/work/insta-automation/insta-automation/gs_animation_studio/planner.py", line 397, in <module>
+    generate(sys.argv[1],sys.argv[2],os.getenv('STUDIO_TOPIC_TEXT','').strip(),os.getenv('STUDIO_SUBJECT','auto'),os.getenv('STUDIO_REFERENCE_TEXT',''))
+  File "/home/runner/work/insta-automation/insta-automation/gs_animation_studio/planner.py", line 393, in generate
+    raise RuntimeError('New-topic plan failed validation after three attempts: '+str(errors))
+RuntimeError: New-topic plan failed validation after three attempts: ['script: Every scene needs a causal animated object, not a static poster', 'Audit: ["Scene 4 explanation and speech are truncated mid-sentence (\'यह योजना पी।\')."]', "Audit: ['Options limited to two choices, original four-option question not fully represented', 'Explanation in ‘explain’ scene truncated and does not cite evidence about industry focus', 'Scene 4 (‘explain’) visual action loosely related, but textual explanation lacks supporting detail']"]
