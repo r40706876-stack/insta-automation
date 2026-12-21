@@ -1,0 +1,321 @@
+{
+  "type": null,
+  "title": "खिलजी वंश का प्रथम शासक",
+  "subject": "इतिहास",
+  "topic_key": "khilji_vansh_pratham_shasak",
+  "share_reason": "परीक्षा में अक्सर विकल्प भ्रमित होते हैं",
+  "recall": "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज खिलजी।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले दोस्त",
+    "benefit": "खिलजी वंश के पहले शासक को याद रखने का आसान तरीका",
+    "cta": "इसे अपने दोस्त को भेजो, जल्दी याद रखो"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "________खिलजी वंश का प्रथम शासक था। जाल पहचानिए।",
+      "teaches": "प्रश्न पहचान",
+      "visual_action": "एक व्यक्ति प्रश्न बोर्ड की ओर चलता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "label": "विद्यार्थी",
+          "id": "object_0",
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "________खिलजी वंश का प्रथम शासक था।",
+      "quiz_options": [
+        "A: जलाल-उद्-दीन फिरोज खिलजी",
+        "B: बलबन"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "दो तीर बाएँ‑दाएँ घूमते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "विकल्प A",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "label": "विकल्प B",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: जलाल-उद्-दीन फिरोज खिलजी",
+        "B: बलबन"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: जलाल-उद्-दीन फिरोज खिलजी।",
+      "speech": "सही उत्तर है: जलाल-उद्-दीन फिरोज खिलजी।",
+      "teaches": "सही उत्तर पहचान",
+      "visual_action": "नक्शे पर दिल्ली पर निशान दिखता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              77.2,
+              28.6
+            ],
+            [
+              77.2,
+              28.6
+            ]
+          ],
+          "label": "दिल्ली",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "गुलाम वंश के शासन को समाप्त",
+      "speech": "गुलाम वंश के शासन को समाप्त कर 13 जून, 1290 ई।",
+      "teaches": "कारण‑परिणाम समझ",
+      "visual_action": "राजा किले में प्रवेश करता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "label": "जलाल-उद्-दीन",
+          "id": "object_0",
+          "color": "#f4e7bf",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            -0.15,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "building",
+          "action": "none",
+          "label": "किलोखरी महल",
+          "id": "object_1",
+          "color": "#b1a4d3",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "स्मरण तकनीक",
+      "visual_action": "सिक्का तराजू पर गिरता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "coin",
+          "action": "fall",
+          "label": "सिक्का",
+          "id": "object_0",
+          "color": "#f5bd3d",
+          "pos": [
+            -0.9,
+            0,
+            1.2
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            -0.9,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "scale",
+          "action": "rise",
+          "label": "तराजू",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.9,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज",
+      "speech": "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज खिलजी।",
+      "teaches": "स्मरण पुनरावृत्ति",
+      "visual_action": "पाठ स्क्रीन पर स्थिर दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "label": "स्मरण कार्ड",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ],
+  "speech": [
+    "________खिलजी वंश का प्रथम शासक था। जाल पहचानिए।",
+    "दो सेकंड सोचिए: A या B?",
+    "सही उत्तर है: जलाल-उद्-दीन फिरोज खिलजी।",
+    "गुलाम वंश के शासन को समाप्त कर 13 जून, 1290 ई।",
+    "यही परीक्षा की आम गलती है।",
+    "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज खिलजी।"
+  ],
+  "titles": [
+    [
+      "पहले अपना जवाब चुनिए",
+      "A या B — सोचिए"
+    ],
+    [
+      "कमेंट में लिखिए: A या B?",
+      "दो सेकंड सोचिए: A या B?"
+    ],
+    [
+      "सही उत्तर",
+      "सही उत्तर है: जलाल-उद्-दीन फिरोज खिलजी।"
+    ],
+    [
+      "तथ्य समझिए",
+      "गुलाम वंश के शासन को समाप्त"
+    ],
+    [
+      "खुद को जाँचिए",
+      "यही परीक्षा की आम गलती है।"
+    ],
+    [
+      "रिवीजन कार्ड",
+      "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज"
+    ]
+  ],
+  "requested_topic": "________खिलजी वंश का प्रथम शासक था।",
+  "automatic_selection": false,
+  "planner": "Cloudflare / @cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "auditor": "Groq / openai/gpt-oss-120b",
+  "dynamic": true,
+  "topic_policy": "easy_single_concept_v1",
+  "quality_version": "rich_3d_v1",
+  "primary_objective": "share",
+  "series_next_topic": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी?"
+}

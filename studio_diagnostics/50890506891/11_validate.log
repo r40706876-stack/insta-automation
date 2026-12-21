@@ -1,0 +1,50 @@
+{
+  "notes_banner": {
+    "version": "studio-notes-v1",
+    "phone": "+91 89892 79637",
+    "safe_area": [
+      36,
+      64,
+      636,
+      151
+    ],
+    "placement": "end_card_last_3s"
+  },
+  "quality_version": "rich_3d_v1",
+  "duration_seconds": 25.25,
+  "dimensions": [
+    720,
+    1280
+  ],
+  "fps": "24/1",
+  "decoded_without_errors": true,
+  "black_intervals": 0,
+  "audio_mean_db": -17.5,
+  "audio_peak_db": -1.4,
+  "sha256": "a9b2caa9c16a59f9ff0cbc09766ade08189e567d43214b16aba8fe6e46388971",
+  "voice": "Edge / Swara female fallback",
+  "published": false,
+  "actual_rendered_motion_checks": {
+    "scene_1_teaching_motion": {
+      "changed_fraction": 0.07161
+    },
+    "scene_2_teaching_motion": {
+      "changed_fraction": 0.0422
+    },
+    "scene_3_teaching_motion": {
+      "changed_fraction": 0.09223
+    },
+    "scene_4_teaching_motion": {
+      "changed_fraction": 0.1896
+    },
+    "scene_5_teaching_motion": {
+      "changed_fraction": 0.25108
+    }
+  },
+  "static_revision_checks": {
+    "scene_6": {
+      "seconds": 4.474013605442177,
+      "bounded_revision_card": true
+    }
+  }
+}

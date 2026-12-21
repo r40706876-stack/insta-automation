@@ -1,0 +1,11 @@
+[
+  {
+    "url": "user-provided",
+    "excerpt": "Verified question-bank reference; do not add claims beyond this reference: {\"subject\": \"History\", \"subject_hi\": \"इतिहास\", \"chapter\": \"दिल्ली सल्तनत (Delhi Sultanate)\", \"sub\": \"\", \"question\": \"________खिलजी वंश का प्रथम शासक था।\", \"options\": {\"a\": \"बलबन\", \"b\": \"मलिक काफूर\", \"c\": \"अला-उद्-दीन खिलजी\", \"d\": \"जलाल-उद्-दीन फिरोज खिलजी\"}, \"answer\": \"d\", \"exams\": [\"RRB Group-D 19-09-2018 (Shift-III)\", \"RRB Group-D 23-10-2018 (Shift-III)\"], \"explanation\": \"गुलाम वंश के शासन को समाप्त कर 13 जून, 1290 ई. को ‘जलालुद्दीन फिरोज खिलजी’ ने खिलजी वंश की स्थापना की। जलालुद्दीन खिलजी ने अपना राज्याभिषेक किलोखरी महल में करवाया। अलाउद्दीन खिलजी, खिलजी वंश का दूसरा शासक था। इसने अपने शासनकाल में ‘मूल्य नियंत्रण प्रणाली’ को दृ ढ़ता से लागू किया तथा दक्षिण भारत में विजय के लिए मलिक काफूर को भेजा।\", \"times_asked\": 2, \"years\": [\"2018\"], \"id\": \"05a6715ef2\", \"seq\": 54}"
+  },
+  {
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "publisher": "Natural Earth, public-domain physical coastline geometry",
+    "note": "Modern Gujarat outline is separately attributed in dandi_map.LICENSE; routes are schematic."
+  }
+]

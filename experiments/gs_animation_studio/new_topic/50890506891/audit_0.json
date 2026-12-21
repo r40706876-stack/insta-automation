@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "reasons": [
+    "Scene 1 visual shows a student walking to a question board, matching question identification.",
+    "Scene 2 arrows spinning represent option comparison, matching teaching goal.",
+    "Scene 3 map of Delhi does not depict the correct answer (a person), so mechanism does not match.",
+    "Scene 4 king entering a castle illustrates cause-effect of Khilji founding, matching teaching.",
+    "Scene 5 coin falling on scale illustrates recall technique, matching teaching.",
+    "Scene 6 static text for revision matches recall repetition."
+  ]
+}

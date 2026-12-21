@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "title": "खिलजी वंश का प्रथम शासक",
+  "subject": "History",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "284669b8dff6b710a6a7d60413a380762cf5eaa5224228c162c67e9e42c50b53",
+  "reference": {
+    "subject": "History",
+    "subject_hi": "इतिहास",
+    "chapter": "दिल्ली सल्तनत (Delhi Sultanate)",
+    "sub": "",
+    "question": "________खिलजी वंश का प्रथम शासक था।",
+    "options": {
+      "a": "बलबन",
+      "b": "मलिक काफूर",
+      "c": "अला-उद्-दीन खिलजी",
+      "d": "जलाल-उद्-दीन फिरोज खिलजी"
+    },
+    "answer": "d",
+    "exams": [
+      "RRB Group-D 19-09-2018 (Shift-III)",
+      "RRB Group-D 23-10-2018 (Shift-III)"
+    ],
+    "explanation": "गुलाम वंश के शासन को समाप्त कर 13 जून, 1290 ई. को ‘जलालुद्दीन फिरोज खिलजी’ ने खिलजी वंश की स्थापना की। जलालुद्दीन खिलजी ने अपना राज्याभिषेक किलोखरी महल में करवाया। अलाउद्दीन खिलजी, खिलजी वंश का दूसरा शासक था। इसने अपने शासनकाल में ‘मूल्य नियंत्रण प्रणाली’ को दृ ढ़ता से लागू किया तथा दक्षिण भारत में विजय के लिए मलिक काफूर को भेजा।",
+    "times_asked": 2,
+    "years": [
+      "2018"
+    ],
+    "id": "05a6715ef2",
+    "seq": 54
+  },
+  "experiment_format": "exam_trap",
+  "primary_objective": "share",
+  "series_next_topic": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी?",
+  "series_next_hash": "03dc3a3776fa4e57d80e3687068f0ef8d6952fdda24e53042c15da493f645eba",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज खिलजी।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले दोस्त",
+    "benefit": "खिलजी वंश के पहले शासक को याद रखने का आसान तरीका",
+    "cta": "इसे अपने दोस्त को भेजो, जल्दी याद रखो"
+  },
+  "share_reason": "परीक्षा में अक्सर विकल्प भ्रमित होते हैं",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: जलाल-उद्-दीन फिरोज खिलजी",
+        "B: बलबन"
+      ],
+      "speech": "________खिलजी वंश का प्रथम शासक था। जाल पहचानिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "प्रश्न पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "एक व्यक्ति प्रश्न बोर्ड की ओर चलता है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: जलाल-उद्-दीन फिरोज खिलजी",
+        "B: बलबन"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प तुलना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "दो तीर बाएँ‑दाएँ घूमते हैं"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: जलाल-उद्-दीन फिरोज खिलजी।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "नक्शे पर दिल्ली पर निशान दिखता है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "गुलाम वंश के शासन को समाप्त कर 13 जून, 1290 ई।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "कारण‑परिणाम समझ",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "राजा किले में प्रवेश करता है"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "स्मरण तकनीक",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "सिक्का तराजू पर गिरता है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: जलाल-उद्-दीन फिरोज खिलजी।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण पुनरावृत्ति",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "पाठ स्क्रीन पर स्थिर दिखता है"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "answer_correct": true,
+  "visual_relevance": true,
+  "hindi_readable": true,
+  "pronunciation_correct": true,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "All video elements correctly match the grounded reference for the Delhi Sultanate Khilji dynasty question."
+  ],
+  "observed_answer": "A",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "A character walks towards a question board displaying the question about Khilji dynasty founder."
+    },
+    {
+      "scene": 2,
+      "observation": "Two directional arrows rotate on screen while prompting a 2-second timer for options A or B."
+    },
+    {
+      "scene": 3,
+      "observation": "A map highlights Delhi pointing to the correct answer Jalal-ud-din Firuz Khilji."
+    },
+    {
+      "scene": 4,
+      "observation": "An animation shows a ruler entering a fort representing the establishment date of 13 June 1290."
+    },
+    {
+      "scene": 5,
+      "observation": "A coin dropping on scales depicts common exam confusion points."
+    },
+    {
+      "scene": 6,
+      "observation": "A clear revision card displays the memory trick with WhatsApp sharing details."
+    }
+  ],
+  "sha256": "a9b2caa9c16a59f9ff0cbc09766ade08189e567d43214b16aba8fe6e46388971",
+  "reviewer": "gemini-3.5-flash-lite / actual rendered video and audio",
+  "reviewed_at": "2026-12-21T20:34:58.614270+00:00",
+  "review_type": "automated_multimodal"
+}
