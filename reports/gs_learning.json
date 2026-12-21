@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:54:56.419461+00:00",
+  "generated_at": "2026-12-21T02:44:50.355012+00:00",
   "windows": {
     "24h": [
       {
@@ -38,15 +38,15 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 156,
+        "reels": 157,
         "metrics": {
           "shares_per_1000": {
-            "mean": 3.2036863468395884,
-            "n": 119
+            "mean": 3.176988960615925,
+            "n": 120
           },
           "saves_per_1000": {
-            "mean": 8.67020045448209,
-            "n": 119
+            "mean": 8.660137838754443,
+            "n": 120
           },
           "average_watch_time": {
             "mean": 4.565966666666667,
@@ -603,15 +603,15 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 283,
+        "reels": 284,
         "metrics": {
           "shares_per_1000": {
-            "mean": 2.9478731330498977,
-            "n": 248
+            "mean": 2.9360342851260026,
+            "n": 249
           },
           "saves_per_1000": {
-            "mean": 7.5788742633886095,
-            "n": 248
+            "mean": 7.5484370173509046,
+            "n": 249
           },
           "average_watch_time": {
             "mean": 5.988782608695652,
@@ -1154,12 +1154,12 @@
   },
   "weekly": {
     "current": {
-      "reels": 5,
+      "reels": 6,
       "best": "17894650998687645",
       "weakest": "18138174334667429",
       "basis": "24h share/save rate; hypotheses only",
-      "mean_shares_per_1000": 7.849934419476872,
-      "mean_saves_per_1000": 5.277624214569355
+      "mean_shares_per_1000": 6.541612016230727,
+      "mean_saves_per_1000": 5.641801273335158
     },
     "previous": {
       "reels": 6,
@@ -1171,7 +1171,7 @@
     }
   },
   "weekly_change": {
-    "mean_shares_per_1000": 5.2997393485852555,
-    "mean_saves_per_1000": 4.202355397365054
+    "mean_shares_per_1000": 3.99141694533911,
+    "mean_saves_per_1000": 4.566532456130857
   }
 }
