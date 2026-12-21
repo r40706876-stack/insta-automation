@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:49:07.322743+00:00",
+  "generated_at": "2026-12-21T20:00:10.150016+00:00",
   "windows": {
     "24h": [
       {
@@ -1162,16 +1162,16 @@
       "mean_saves_per_1000": 4.835829662858707
     },
     "previous": {
-      "reels": 5,
-      "best": "18006798065809604",
+      "reels": 4,
+      "best": "18121838965802267",
       "weakest": "17920504317490591",
       "basis": "24h share/save rate; hypotheses only",
-      "mean_shares_per_1000": 3.06023408506994,
-      "mean_saves_per_1000": 1.2903225806451613
+      "mean_shares_per_1000": 2.2123893805309733,
+      "mean_saves_per_1000": 0.0
     }
   },
   "weekly_change": {
-    "mean_shares_per_1000": 2.5468619288421115,
-    "mean_saves_per_1000": 3.545507082213546
+    "mean_shares_per_1000": 3.394706633381078,
+    "mean_saves_per_1000": 4.835829662858707
   }
 }
