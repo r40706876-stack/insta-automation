@@ -1,0 +1,43 @@
+{
+  "answer_correct": true,
+  "visual_relevance": true,
+  "hindi_readable": true,
+  "pronunciation_correct": true,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "All video elements correctly match the grounded reference for Tejas LCA."
+  ],
+  "observed_answer": "तेजस",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Question displayed asking name of India-designed light combat aircraft with options A (Tejas) and B (Virat)."
+    },
+    {
+      "scene": 2,
+      "observation": "Timer countdown of 2 seconds given to think."
+    },
+    {
+      "scene": 3,
+      "observation": "Correct answer Tejas is revealed."
+    },
+    {
+      "scene": 4,
+      "observation": "Explanation given showing HAL and engine representation for Tejas design."
+    },
+    {
+      "scene": 5,
+      "observation": "Common exam mistake warning shown with directional indicator."
+    },
+    {
+      "scene": 6,
+      "observation": "Revision card shown clearly with the trick to remember Tejas."
+    }
+  ],
+  "sha256": "93a78912ef8a140026c0715558bc6cd753ab00dc957c251e289e81bda11c1a2d",
+  "reviewer": "gemini-3.5-flash-lite / actual rendered video and audio",
+  "reviewed_at": "2026-12-24T17:59:01.618584+00:00",
+  "review_type": "automated_multimodal"
+}

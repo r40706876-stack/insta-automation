@@ -1,0 +1,297 @@
+{
+  "title": "तेजस लाइट कॉम्बैट एयरक्राफ्ट",
+  "subject": "स्टैटिक जीके",
+  "topic_key": "tejas_light_combat_aircraft",
+  "share_reason": "दोस्त को तेजस नाम याद रखने में मदद",
+  "recall": "याद रखने की ट्रिक: तेजस।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "तेजस का नाम याद रख कर प्रश्न हल कर सकते हैं",
+    "cta": "तेजस को याद रखो, परीक्षा में पूछेंगे"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है? दृश्य देखिए।",
+      "teaches": "प्रश्न पहचान",
+      "visual_action": "एक किताब ऊपर उठती है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "rise",
+          "label": "प्रश्न",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ],
+      "hook_question": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है?",
+      "quiz_options": [
+        "A: तेजस",
+        "B: विराट"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "दो किताबें बाएँ‑दाएँ चलती हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "walk",
+          "label": "तेजस",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            -0.15,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "book",
+          "action": "walk",
+          "label": "विराट",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            1.65,
+            0,
+            0
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: तेजस",
+        "B: विराट"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: तेजस।",
+      "speech": "सही उत्तर है: तेजस।",
+      "teaches": "सही उत्तर पहचान",
+      "visual_action": "सही उत्तर वाली किताब ऊपर उठती है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "rise",
+          "label": "तेजस",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "भारत में डिजाइन और निर्मित लाइट",
+      "speech": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम तेजस है।",
+      "teaches": "निर्माणकर्ता जानकारी",
+      "visual_action": "HAL बॉक्स और इंजन गियर घूमते हैं",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "box",
+          "action": "spin",
+          "label": "HAL",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "gear",
+          "action": "spin",
+          "label": "इंजन",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "परीक्षा तैयारी",
+      "visual_action": "छात्र तेजस शब्द की ओर चलता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "move",
+          "label": "तेजस",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: तेजस।",
+      "speech": "याद रखने की ट्रिक: तेजस।",
+      "teaches": "स्मरण",
+      "visual_action": "तेजस शब्द स्थिर दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "label": "तेजस",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ],
+  "speech": [
+    "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है? दृश्य देखिए।",
+    "दो सेकंड सोचिए: A या B?",
+    "सही उत्तर है: तेजस।",
+    "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम तेजस है।",
+    "यही परीक्षा की आम गलती है।",
+    "याद रखने की ट्रिक: तेजस।"
+  ],
+  "titles": [
+    [
+      "पहले अपना जवाब चुनिए",
+      "A या B — सोचिए"
+    ],
+    [
+      "कमेंट में लिखिए: A या B?",
+      "दो सेकंड सोचिए: A या B?"
+    ],
+    [
+      "सही उत्तर",
+      "सही उत्तर है: तेजस।"
+    ],
+    [
+      "तथ्य समझिए",
+      "भारत में डिजाइन और निर्मित लाइट"
+    ],
+    [
+      "खुद को जाँचिए",
+      "यही परीक्षा की आम गलती है।"
+    ],
+    [
+      "रिवीजन कार्ड",
+      "याद रखने की ट्रिक: तेजस।"
+    ]
+  ],
+  "requested_topic": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है?",
+  "automatic_selection": false,
+  "planner": "Groq / openai/gpt-oss-120b",
+  "auditor": "Groq / openai/gpt-oss-20b",
+  "dynamic": true,
+  "topic_policy": "easy_single_concept_v1",
+  "quality_version": "rich_3d_v1",
+  "primary_objective": "save",
+  "series_next_topic": "'सोलंग (Solung)' उत्सव किस राज्य में मनाया जाता है?"
+}

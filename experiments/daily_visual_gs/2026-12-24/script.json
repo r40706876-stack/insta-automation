@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "title": "तेजस लाइट कॉम्बैट एयरक्राफ्ट",
+  "subject": "Traditional GK",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "6641715ae5d4c0adb9039bf1758cae06a443c4ac08de85aa9b2235e39c716ad4",
+  "reference": {
+    "subject": "Traditional GK",
+    "subject_hi": "सामान्य ज्ञान",
+    "chapter": "अंतरिक्ष कार्यक्रम (Space Programme)",
+    "sub": "",
+    "question": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है?",
+    "options": {
+      "a": "विराट",
+      "b": "पवन",
+      "c": "तेजस",
+      "d": "पुष्पक"
+    },
+    "answer": "c",
+    "exams": [
+      "RRB Group D 27/09/2022 (Shift-I)"
+    ],
+    "explanation": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम तेजस है। इसका निर्माण सार्वजनिक क्षेत्र की कंपनी हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) द्वारा किया गया है। यह अपने वर्ग में सबसे हल्का सबसे छोटा और टेललेस मल्टी-रोल सुपरसोनिक लड़ाकू विमान है। यह अधिकत्तम 1.8 मैक की गति को प्राप्त कर सकता है।",
+    "times_asked": 1,
+    "years": [
+      "2022"
+    ],
+    "id": "f5ef8cd5e6",
+    "seq": 201
+  },
+  "experiment_format": "visual_mystery",
+  "primary_objective": "save",
+  "series_next_topic": "'सोलंग (Solung)' उत्सव किस राज्य में मनाया जाता है?",
+  "series_next_hash": "fd80fdcc7794a4bc24cdc46606f826078cb1e374443a9c42b8ab9dc816d6514a",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: तेजस।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "तेजस का नाम याद रख कर प्रश्न हल कर सकते हैं",
+    "cta": "तेजस को याद रखो, परीक्षा में पूछेंगे"
+  },
+  "share_reason": "दोस्त को तेजस नाम याद रखने में मदद",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: तेजस",
+        "B: विराट"
+      ],
+      "speech": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम क्या है? दृश्य देखिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "प्रश्न पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "एक किताब ऊपर उठती है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: तेजस",
+        "B: विराट"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प तुलना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "दो किताबें बाएँ‑दाएँ चलती हैं"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: तेजस।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर पहचान",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "सही उत्तर वाली किताब ऊपर उठती है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "भारत में डिजाइन और निर्मित लाइट कॉम्बैट एयरक्राफ्ट का नाम तेजस है।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "निर्माणकर्ता जानकारी",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "HAL बॉक्स और इंजन गियर घूमते हैं"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "परीक्षा तैयारी",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "institution",
+        "visible_action": "छात्र तेजस शब्द की ओर चलता है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: तेजस।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "तेजस शब्द स्थिर दिखता है"
+      }
+    }
+  ]
+}
