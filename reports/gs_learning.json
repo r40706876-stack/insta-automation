@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:34:50.420791+00:00",
+  "generated_at": "2026-12-24T03:45:36.389675+00:00",
   "windows": {
     "24h": [
       {
@@ -603,15 +603,15 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 285,
+        "reels": 286,
         "metrics": {
           "shares_per_1000": {
-            "mean": 2.980104101473871,
-            "n": 250
+            "mean": 2.9682311767668037,
+            "n": 251
           },
           "saves_per_1000": {
-            "mean": 7.555452571607082,
-            "n": 250
+            "mean": 7.542450152969454,
+            "n": 251
           },
           "average_watch_time": {
             "mean": 5.988782608695652,
