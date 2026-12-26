@@ -1,6 +1,3 @@
 FORMAT: list
 List ke liye kaafi chhote sawal nahi -> loop format
 7 PYQ nahi bana; purana loop format band hai -> koi post nahi
-FORMAT: list
-List ke liye kaafi chhote sawal nahi -> loop format
-7 PYQ nahi bana; purana loop format band hai -> koi post nahi
