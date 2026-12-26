@@ -1,0 +1,287 @@
+{
+  "title": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति",
+  "subject": "भूगोल",
+  "topic_key": "duniya_ke_sabse_bade_railway_me_indian_railway",
+  "share_reason": "RRB परीक्षा में अक्सर विकल्प भ्रमित करता है",
+  "recall": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी कर रहे मित्र",
+    "benefit": "भूलने वाले विकल्प को सही समझें",
+    "cta": "इसे अपने दोस्त को भेजें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? जाल पहचानिए।",
+      "teaches": "प्रश्न पहचानना",
+      "visual_action": "प्रश्न पाठ स्क्रीन पर दिखता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "तीन तीर विकल्प की ओर घुमते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "spin",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "speech": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "teaches": "सही उत्तर पहचानना",
+      "visual_action": "मानचित्र पर मार्ग ट्रेस होता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              72.5714,
+              23.0225
+            ],
+            [
+              72.8777,
+              19.076
+            ]
+          ],
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "(12ii) जल परिवहन (Water Transport)।",
+      "speech": "(12ii) जल परिवहन (Water Transport)।",
+      "teaches": "मॉडल समझना",
+      "visual_action": "ट्रेन मुंबई से अहमदाबाद तक चलती है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "train",
+          "action": "move",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "तुलना याद रखना",
+      "visual_action": "पैदल चलने वाला और ट्रेन एक साथ चलते हैं",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            -0.15,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "train",
+          "action": "move",
+          "id": "object_1",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            1.65,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: अहमदाबाद और",
+      "speech": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+      "teaches": "त्वरित स्मरण",
+      "visual_action": "टेक्स्ट स्क्रीन पर फ्लैश होता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "map",
+          "action": "none",
+          "map_region": "india",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ]
+        }
+      ]
+    }
+  ],
+  "speech": [
+    "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? जाल पहचानिए।",
+    "दो सेकंड सोचिए: A या B?",
+    "सही उत्तर है: अहमदाबाद और मुंबई।",
+    "(12ii) जल परिवहन (Water Transport)।",
+    "यही परीक्षा की आम गलती है।",
+    "याद रखने की ट्रिक: अहमदाबाद और मुंबई।"
+  ],
+  "titles": [
+    [
+      "पहले अपना जवाब चुनिए",
+      "A या B — सोचिए"
+    ],
+    [
+      "कमेंट में लिखिए: A या B?",
+      "दो सेकंड सोचिए: A या B?"
+    ],
+    [
+      "सही उत्तर",
+      "सही उत्तर है: अहमदाबाद और मुंबई।"
+    ],
+    [
+      "तथ्य समझिए",
+      "(12ii) जल परिवहन (Water Transport)।"
+    ],
+    [
+      "खुद को जाँचिए",
+      "यही परीक्षा की आम गलती है।"
+    ],
+    [
+      "रिवीजन कार्ड",
+      "याद रखने की ट्रिक: अहमदाबाद और"
+    ]
+  ],
+  "requested_topic": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+  "automatic_selection": false,
+  "planner": "Groq / openai/gpt-oss-20b",
+  "auditor": "Gemini / gemini-2.5-flash",
+  "dynamic": true,
+  "topic_policy": "easy_single_concept_v1",
+  "quality_version": "rich_3d_v1",
+  "primary_objective": "share",
+  "series_next_topic": "नागालैंड की राजधानी क्या है?"
+}

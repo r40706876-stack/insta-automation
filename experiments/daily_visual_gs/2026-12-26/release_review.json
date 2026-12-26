@@ -1,0 +1,46 @@
+{
+  "answer_correct": false,
+  "visual_relevance": false,
+  "hindi_readable": true,
+  "pronunciation_correct": false,
+  "audio_visual_match": false,
+  "answer_reveal_timing": true,
+  "revision_card_readable": false,
+  "reasons": [
+    "The question asks about Indian Railways ranking globally, but options and answer discuss Ahmedabad-Mumbai bullet train, which is a complete question-answer mismatch.",
+    "Audio speaks '(12ii) जल परिवहन (Water Transport)' which is an errant textbook heading unrelated to the question.",
+    "Visuals in explanation show a generic blue toy bus/train rather than relevant railway ranking or bullet train concept.",
+    "Revision card text is incomplete/cut off ('याद रखने की ट्रिक: अहमदाबाद और') and card map is empty."
+  ],
+  "observed_answer": "B: अहमदाबाद और मुंबई (mismatched with question: दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?)",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Screen presents question about Indian Railway's world rank with choices 'सूरत और मुंबई' vs 'अहमदाबाद और मुंबई'."
+    },
+    {
+      "scene": 2,
+      "observation": "Countdown timer runs from 2 to 1 without revealing the answer prematurely."
+    },
+    {
+      "scene": 3,
+      "observation": "Answer revealed as 'अहमदाबाद और मुंबई' with a line drawn on an India map between Gujarat and Mumbai."
+    },
+    {
+      "scene": 4,
+      "observation": "A small blue bus model sits on a dark plane while voice reads '(12ii) जल परिवहन (Water Transport)'."
+    },
+    {
+      "scene": 5,
+      "observation": "A 3D character walks past the generic blue vehicle while voice says 'यही परीक्षा की आम गलती है'."
+    },
+    {
+      "scene": 6,
+      "observation": "Revision card shows truncated text 'याद रखने की ट्रिक: अहमदाबाद और' with contact overlay at the top."
+    }
+  ],
+  "sha256": "eeeccb4cf1b4f26a508a030f2b3f56e96b0122a6592e1fe6d7d397ebe13b2266",
+  "reviewer": "gemini-3.8-flash / actual rendered video and audio",
+  "reviewed_at": "2026-12-26T17:09:57.261154+00:00",
+  "review_type": "automated_multimodal"
+}

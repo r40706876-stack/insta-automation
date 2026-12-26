@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "title": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति",
+  "subject": "Geography",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "4fed0441a79aed8ca8e679bf15aab9cb0bd32d9083c6b97c573a9f08089c350b",
+  "reference": {
+    "subject": "Geography",
+    "subject_hi": "भूगोल",
+    "chapter": "भारत में परिवहन (Transport in India)",
+    "sub": "थल परिवहन (Land Transport)",
+    "question": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है?",
+    "options": {
+      "a": "सूरत और मुंबई",
+      "b": "अहमदाबाद और मुंबई",
+      "c": "वडोदरा और मुम्बई",
+      "d": "वापी और मुंबई"
+    },
+    "answer": "b",
+    "exams": [
+      "RRB Group-D 01-10-2018 (Shift-III)",
+      "RRB Group-D 09-10-2018 (Shift-I)"
+    ],
+    "explanation": "भारत की पहली बुलेट ट्रेन अहमदाबाद और मुंबई के बीच चलने के लिए प्रस्तावित है, जिसकी अधिकतम गति 350 किलोमीटर प्रति घंटा होगी। भारत और जापान के बीच बुलेट ट्रेन एक अहम समझौता है, जिसमें जापान 88,000 करोड़ रुपये के इस प्रोजेक्ट के लिए कुल लागत का 80 प्रतिशत (0.1 प्रतिशत ब्याज दर पर) कर्ज के रूप में देगा। (12ii) जल परिवहन (Water Transport)",
+    "times_asked": 2,
+    "years": [
+      "2018"
+    ],
+    "id": "76081088d0",
+    "seq": 153
+  },
+  "experiment_format": "exam_trap",
+  "primary_objective": "share",
+  "series_next_topic": "नागालैंड की राजधानी क्या है?",
+  "series_next_hash": "d9ffdb5a2aca39adc9ab07eceb41c889ff71ce40dc1f3170085ccbd260e1835c",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी कर रहे मित्र",
+    "benefit": "भूलने वाले विकल्प को सही समझें",
+    "cta": "इसे अपने दोस्त को भेजें"
+  },
+  "share_reason": "RRB परीक्षा में अक्सर विकल्प भ्रमित करता है",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "speech": "दुनिया के सबसे बड़े रेलवे में भारतीय रेलवे की स्थिति क्या है? जाल पहचानिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "प्रश्न पहचानना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "प्रश्न पाठ स्क्रीन पर दिखता है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: सूरत और मुंबई",
+        "B: अहमदाबाद और मुंबई"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प तुलना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "तीन तीर विकल्प की ओर घुमते हैं"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: अहमदाबाद और मुंबई।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही उत्तर पहचानना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "मानचित्र पर मार्ग ट्रेस होता है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "(12ii) जल परिवहन (Water Transport)।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "मॉडल समझना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "ट्रेन मुंबई से अहमदाबाद तक चलती है"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "यही परीक्षा की आम गलती है।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "तुलना याद रखना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "पैदल चलने वाला और ट्रेन एक साथ चलते हैं"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: अहमदाबाद और मुंबई।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "त्वरित स्मरण",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "टेक्स्ट स्क्रीन पर फ्लैश होता है"
+      }
+    }
+  ]
+}

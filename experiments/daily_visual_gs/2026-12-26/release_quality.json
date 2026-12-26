@@ -1,0 +1,12 @@
+{
+  "safe_to_publish": false,
+  "blocking_reasons": [
+    "unverified answer_correct",
+    "unverified visual_relevance",
+    "unverified pronunciation_correct",
+    "unverified audio_visual_match",
+    "unverified revision_card_readable"
+  ],
+  "sha256": "eeeccb4cf1b4f26a508a030f2b3f56e96b0122a6592e1fe6d7d397ebe13b2266",
+  "version": "rendered_release_v1"
+}
