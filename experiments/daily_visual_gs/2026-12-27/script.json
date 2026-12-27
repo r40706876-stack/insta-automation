@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "title": "When was Harshacharita written?",
+  "subject": "History",
+  "renderer_version": "rich_3d_v1",
+  "question_hash": "03dc3a3776fa4e57d80e3687068f0ef8d6952fdda24e53042c15da493f645eba",
+  "reference": {
+    "subject": "History",
+    "subject_hi": "इतिहास",
+    "chapter": "प्राचीनकालीन साहित्य एवं साहित्यकार (Ancient Literature and Litterateur)",
+    "sub": "",
+    "question": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी?",
+    "options": {
+      "a": "कालिदास",
+      "b": "बीरबल",
+      "c": "बाणभट्ट",
+      "d": "तुलसीदास"
+    },
+    "answer": "c",
+    "exams": [
+      "RRB Group-D 26-09-2018 (Shift-II)",
+      "RRB Group-D 26-11-2018 (Shift-III)"
+    ],
+    "explanation": "हर्षवर्धन 606 ई. में राजगद्दी पर बैठा। हर्ष ने अपनी राजधानी कन्नौज में स्थापित की। हर्षचरित, संस्कृत में बाणभट्ट द्वारा रचित ग्रन्थ है जिसमें उसने हर्षवर्धन के जीवन चरित्र तथा उसके प्रशासन का वर्णन किया है। यह संस्कृत का सबसे प्राचीन ग्रन्थ है।",
+    "times_asked": 2,
+    "years": [
+      "2018"
+    ],
+    "id": "ac58b10966",
+    "seq": 84
+  },
+  "experiment_format": "visual_mystery",
+  "primary_objective": "save",
+  "series_next_topic": "त्रिपिटक पवित्र धर्मग्रंथ कौन से धर्म से संबंधित है?",
+  "series_next_hash": "5a7979a3f48b348424e0daa3855f99c2a7af33bf69b12882c8560c06a48d8f94",
+  "topic_policy": "evidence_cohort_v2",
+  "topic_priority": 1.0,
+  "recall": "याद रखने की ट्रिक: बाणभट्ट।",
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "ग्स परीक्षा की त्यारी करने वाले मित्र",
+    "benefit": "हर्षचरित लेखक बाण़विल्ल को याद रखेंगे",
+    "cta": "दोस्त को बाण़विल्ल बताईए"
+  },
+  "share_reason": "सही लेखक याद रखेंगे",
+  "scenes": [
+    {
+      "label": "पहले अपना जवाब चुनिए",
+      "quiz_options": [
+        "A: कालिदास",
+        "B: बाणभट्ट"
+      ],
+      "speech": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी? दृश्य देखिए।",
+      "role": "hook",
+      "revision_card": false,
+      "teaches": "िस प्रश्न को स्मज्हिए",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "किताब हवा में कि विशेष हो रहि है"
+      }
+    },
+    {
+      "label": "कमेंट में लिखिए: A या B?",
+      "quiz_options": [
+        "A: कालिदास",
+        "B: बाणभट्ट"
+      ],
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "role": "challenge",
+      "revision_card": false,
+      "teaches": "विकल्प विजार करना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "दो व्यक्ति विकल्प A कि विकल्प B की रि से विचार कर रहे है"
+      }
+    },
+    {
+      "label": "सही उत्तर",
+      "quiz_options": null,
+      "speech": "सही उत्तर है: बाणभट्ट।",
+      "role": "reveal",
+      "revision_card": false,
+      "teaches": "सही है की स्मज्ह",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "किताब हवा में विशेष हो रहि है व वह विशेष हो रहा है"
+      }
+    },
+    {
+      "label": "तथ्य समझिए",
+      "quiz_options": null,
+      "speech": "हर्षवर्धन 606 ई।",
+      "role": "explain",
+      "revision_card": false,
+      "teaches": "विशेष स्मज्हिए",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "व्यक्ति किताब की रि से विचार कर रहा है"
+      }
+    },
+    {
+      "label": "खुद को जाँचिए",
+      "quiz_options": null,
+      "speech": "में राजगद्दी पर बैठा।",
+      "role": "transfer",
+      "revision_card": false,
+      "teaches": "विजार करना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "किताब हवा में विशेष हो रहि है"
+      }
+    },
+    {
+      "label": "रिवीजन कार्ड",
+      "quiz_options": null,
+      "speech": "याद रखने की ट्रिक: बाणभट्ट।",
+      "role": "revision",
+      "revision_card": true,
+      "teaches": "स्मरण करना",
+      "animation": {
+        "type": "blender_3d",
+        "setting": "neutral",
+        "visible_action": "कोई से विशेष हो रहर है"
+      }
+    }
+  ]
+}
