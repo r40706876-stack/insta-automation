@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:41:00.559080+00:00",
+  "generated_at": "2026-12-27T14:03:18.655988+00:00",
   "windows": {
     "24h": [
       {
@@ -1154,7 +1154,7 @@
   },
   "weekly": {
     "current": {
-      "reels": 2,
+      "reels": 1,
       "best": null,
       "weakest": null,
       "basis": "24h share/save rate; hypotheses only",
@@ -1164,7 +1164,7 @@
     "previous": {
       "reels": 7,
       "best": "17894650998687645",
-      "weakest": "17878554630649927",
+      "weakest": "18138174334667429",
       "basis": "24h share/save rate; hypotheses only",
       "mean_shares_per_1000": 5.607096013912051,
       "mean_saves_per_1000": 4.835829662858707
