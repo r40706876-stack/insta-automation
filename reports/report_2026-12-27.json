@@ -1,0 +1,108 @@
+{
+ "account": {
+  "id": "17841477059520189",
+  "followers_count": 186,
+  "media_count": 530
+ },
+ "rows": [
+  {
+   "id": "18134304533482000",
+   "time": "2026-12-27T04:30",
+   "format": "list",
+   "link": "https://www.instagram.com/reel/Dhb-HJGgrpV/",
+   "likes": 4,
+   "comments": 0,
+   "reach": 110,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 5,
+   "views": 141,
+   "ig_reels_avg_watch_time": 5195
+  },
+  {
+   "id": "17943805383123806",
+   "time": "2026-12-27T01:30",
+   "format": "list",
+   "link": "https://www.instagram.com/reel/DhbpdemSZny/",
+   "likes": 6,
+   "comments": 0,
+   "reach": 114,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 8,
+   "views": 149,
+   "ig_reels_avg_watch_time": 5306
+  },
+  {
+   "id": "17958967449346818",
+   "time": "2026-12-22T12:51",
+   "format": "other",
+   "link": "https://www.instagram.com/reel/DhQF9KQBVHK/",
+   "likes": 2,
+   "comments": 0,
+   "reach": 86,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 118,
+   "ig_reels_avg_watch_time": 3995
+  },
+  {
+   "id": "17916340401596204",
+   "time": "2026-12-20T16:30",
+   "format": "list",
+   "link": "https://www.instagram.com/reel/DhLO88fyak_/",
+   "likes": 4,
+   "comments": 0,
+   "reach": 108,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 5,
+   "views": 138,
+   "ig_reels_avg_watch_time": 4292
+  },
+  {
+   "id": "17933664450184836",
+   "time": "2026-12-20T14:30",
+   "format": "list",
+   "link": "https://www.instagram.com/reel/DhLBRNLh0u0/",
+   "likes": 0,
+   "comments": 0,
+   "reach": 109,
+   "saved": 2,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 157,
+   "ig_reels_avg_watch_time": 7254
+  },
+  {
+   "id": "18140875000781299",
+   "time": "2026-12-20T12:50",
+   "format": "other",
+   "link": "https://www.instagram.com/reel/DhK8Rs2yZ2A/",
+   "likes": 2,
+   "comments": 0,
+   "reach": 100,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 3,
+   "views": 116,
+   "ig_reels_avg_watch_time": 7074
+  },
+  {
+   "id": "17928639894450731",
+   "time": "2026-12-20T11:30",
+   "format": "list",
+   "link": "https://www.instagram.com/reel/DhKvDP9zMgl/",
+   "likes": 2,
+   "comments": 0,
+   "reach": 113,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 148,
+   "ig_reels_avg_watch_time": 4421
+  }
+ ],
+ "insights_error": null
+}
