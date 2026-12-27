@@ -1,0 +1,15 @@
+{
+  "safe_to_publish": false,
+  "blocking_reasons": [
+    "rendered review missing or stale",
+    "unverified answer_correct",
+    "unverified visual_relevance",
+    "unverified hindi_readable",
+    "unverified pronunciation_correct",
+    "unverified audio_visual_match",
+    "unverified answer_reveal_timing",
+    "unverified revision_card_readable"
+  ],
+  "sha256": "4357676cafe77c1796c5570498239f8e99148bea2d9810c1e27a1bacfa380000",
+  "version": "rendered_release_v1"
+}

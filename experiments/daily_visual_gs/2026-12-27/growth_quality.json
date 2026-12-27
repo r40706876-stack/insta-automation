@@ -1,0 +1,13 @@
+{
+  "version": "growth_qa_v1",
+  "safe_to_publish": true,
+  "blocking_reasons": [],
+  "warnings": [],
+  "first_hook": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी? दृश्य देखिए।",
+  "question": "हर्षचरित, राजा हर्षवर्धन की जीवनी, किसने लिखी थी?",
+  "revision_value": true,
+  "share_value": true,
+  "follow_value": true,
+  "manual_visual_review_required": false,
+  "note": "This checks script metadata, not real viewer retention or visual accuracy."
+}
