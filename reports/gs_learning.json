@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:25:15.572819+00:00",
+  "generated_at": "2026-12-28T12:33:44.228597+00:00",
   "windows": {
     "24h": [
       {
@@ -38,15 +38,15 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 161,
+        "reels": 163,
         "metrics": {
           "shares_per_1000": {
-            "mean": 3.0745054457573473,
-            "n": 124
+            "mean": 3.0947168845065405,
+            "n": 126
           },
           "saves_per_1000": {
-            "mean": 8.491334361599407,
-            "n": 124
+            "mean": 8.623977087398726,
+            "n": 126
           },
           "average_watch_time": {
             "mean": 4.565966666666667,
@@ -1154,12 +1154,12 @@
   },
   "weekly": {
     "current": {
-      "reels": 3,
-      "best": "18134304533482000",
+      "reels": 5,
+      "best": "18394814767225595",
       "weakest": "17958967449346818",
       "basis": "24h share/save rate; hypotheses only",
-      "mean_shares_per_1000": 0.0,
-      "mean_saves_per_1000": 4.569640062597809
+      "mean_shares_per_1000": 2.1739130434782608,
+      "mean_saves_per_1000": 5.601143090426618
     },
     "previous": {
       "reels": 7,
@@ -1171,7 +1171,7 @@
     }
   },
   "weekly_change": {
-    "mean_shares_per_1000": -5.607096013912051,
-    "mean_saves_per_1000": -0.26618960026089766
+    "mean_shares_per_1000": -3.4331829704337906,
+    "mean_saves_per_1000": 0.7653134275679108
   }
 }
