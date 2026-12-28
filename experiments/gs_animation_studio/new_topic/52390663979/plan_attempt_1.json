@@ -1,0 +1,227 @@
+{
+  "title": "सोलंग उत्सव का राज्य",
+  "subject": "स्टैटिक जीके",
+  "topic_key": "solung_utsav_state",
+  "share_reason": "परीक्षा में आम भ्रम दूर करने के लिए",
+  "recall": "याद रखने की ट्रिक: अरुणाचल प्रदेश।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "सोलंग उत्सव का राज्य सही पहचानें",
+    "cta": "दोस्त को बताओ, अरुणाचल प्रदेश"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "'सोलंग (Solung)' उत्सव किस राज्य में मनाया जाता है? जाल पहचानिए।",
+      "teaches": "उत्सव के राज्य की पहचान",
+      "visual_action": "तीर स्क्रीन पर बाएँ‑दाएँ चल रहा है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "arrow",
+          "action": "move",
+          "label": "?",
+          "id": "object_0",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ],
+          "color": "#59c7c5",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "hook_question": "'सोलंग (Solung)' उत्सव किस राज्य में मनाया जाता है?",
+      "quiz_options": [
+        "A: मध्य प्रदेश",
+        "B: अरुणाचल प्रदेश"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्पों पर विचार",
+      "visual_action": "व्यक्ति दो विकल्पों के बीच चल रहा है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "label": "विचारकर्ता",
+          "id": "object_0",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ],
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: मध्य प्रदेश",
+        "B: अरुणाचल प्रदेश"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: अरुणाचल प्रदेश।",
+      "speech": "सही उत्तर है: अरुणाचल प्रदेश।",
+      "teaches": "सही उत्तर बताना",
+      "visual_action": "नक्शे पर अरुणाचल प्रदेश को रेखा से दिखाया गया",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "map",
+          "action": "trace",
+          "map_region": "india",
+          "route": [
+            [
+              92.0,
+              27.0
+            ],
+            [
+              93.0,
+              28.0
+            ]
+          ],
+          "label": "अर्जुनाचल",
+          "id": "object_0",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "color": "#59c7c5"
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "यह मुख्यतः कृषि आधारित त्यौहार है।",
+      "speech": "यह मुख्यतः कृषि आधारित त्यौहार है।",
+      "teaches": "उत्सव का कृषि संबंध समझना",
+      "visual_action": "पानी खेत में बह रहा है, कृषि दर्शाता",
+      "setting": "village",
+      "objects": [
+        {
+          "kind": "water",
+          "action": "flow",
+          "label": "नदी",
+          "id": "object_0",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "to": [
+            1.2,
+            0,
+            0
+          ],
+          "color": "#18a9dd",
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "परीक्षा में सामान्य गलती पहचानना",
+      "visual_action": "व्यक्ति बोर्ड की ओर चलता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "label": "छात्र",
+          "id": "object_0",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ],
+          "color": "#f4e7bf",
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: अरुणाचल प्रदेश।",
+      "speech": "याद रखने की ट्रिक: अरुणाचल प्रदेश।",
+      "teaches": "स्मरण को सुदृढ़ करना",
+      "visual_action": "स्थिर रिवीजन कार्ड दिखाया गया",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "map",
+          "action": "none",
+          "map_region": "india",
+          "label": "अर्जुनाचल",
+          "id": "object_0",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "color": "#59c7c5"
+        }
+      ]
+    }
+  ]
+}
