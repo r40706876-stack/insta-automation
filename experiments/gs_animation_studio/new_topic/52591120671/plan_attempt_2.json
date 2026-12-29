@@ -1,0 +1,250 @@
+{
+  "type": null,
+  "title": "दूसरी पंचवर्षीय योजना में उद्योग पर जोर",
+  "subject": "अर्थशास्त्र",
+  "topic_key": "dusri_panchvarshiya_yojana_udyog",
+  "share_reason": "दूसरी पंचवर्षीय योजना में उद्योग पर जोर को याद रखें",
+  "recall": "याद रखने की ट्रिक: उद्योग।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले दोस्त",
+    "benefit": "दूसरी पंचवर्षीय योजना में उद्योग पर जोर को याद रखेंगे",
+    "cta": "दोस्त को अभी बताओ"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "दूसरी पंचवर्षीय योजना में, इनमें से किस क्षेत्र पर सर्वाधिक जोर दिया गया था? जाल पहचानिए।",
+      "teaches": "प्लान के प्रमुख क्षेत्र को पहचानना",
+      "visual_action": "एक व्यक्ति प्रश्न चिह्न के सामने खड़ा होकर सोचता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "person",
+          "action": "walk",
+          "id": "object_0",
+          "label": "",
+          "color": "#f4e7bf",
+          "pos": [
+            -0.45,
+            0,
+            0
+          ],
+          "size": [
+            1.05,
+            1.05,
+            1.05
+          ],
+          "to": [
+            0.75,
+            0,
+            0
+          ]
+        }
+      ],
+      "hook_question": "दूसरी पंचवर्षीय योजना में, इनमें से किस क्षेत्र पर सर्वाधिक जोर दिया गया था?",
+      "quiz_options": [
+        "A: उद्योग",
+        "B: ऊर्जा"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्पों पर विचार करना",
+      "visual_action": "दो बड़े बॉक्स ऊपर उठते हैं, एक पर 'उद्योग', दूसरा पर 'ऊर्जा' लिखा",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "box",
+          "action": "rise",
+          "label": "उद्योग",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            -0.9,
+            0,
+            1.2
+          ]
+        },
+        {
+          "kind": "box",
+          "action": "rise",
+          "label": "ऊर्जा",
+          "id": "object_1",
+          "color": "#59c7c5",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.9,
+            0,
+            1.2
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: उद्योग",
+        "B: ऊर्जा"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: उद्योग।",
+      "speech": "सही उत्तर है: उद्योग।",
+      "teaches": "सही विकल्प पहचानना",
+      "visual_action": "उद्योग वाला बॉक्स हल्का चमकता है",
+      "setting": "neutral",
+      "objects": [
+        {
+          "kind": "box",
+          "action": "pulse",
+          "label": "उद्योग",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "यह योजना पी।",
+      "speech": "यह योजना पी।",
+      "teaches": "उद्योग पर जोर का कारण समझना",
+      "visual_action": "फैक्ट्री ऊपर उठती है और धुआँ उठता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "factory",
+          "action": "rise",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "उद्योग के महत्व की तुलना करना",
+      "visual_action": "इंडस्ट्री बिल्डिंग घूमती है, कृषि बिल्डिंग स्थिर रहती है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "building",
+          "action": "spin",
+          "label": "उद्योग",
+          "id": "object_0",
+          "color": "#b1a4d3",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "building",
+          "action": "none",
+          "label": "कृषि",
+          "id": "object_1",
+          "color": "#b1a4d3",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: उद्योग।",
+      "speech": "याद रखने की ट्रिक: उद्योग।",
+      "teaches": "त्वरित स्मरण",
+      "visual_action": "स्मृति कार्ड स्क्रीन पर दिखता है",
+      "setting": "neutral",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "id": "object_0",
+          "label": "",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}
