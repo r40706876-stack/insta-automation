@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:18:54.757147+00:00",
+  "generated_at": "2026-12-30T09:57:41.069833+00:00",
   "windows": {
     "24h": [
       {
@@ -271,15 +271,15 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 245,
+        "reels": 247,
         "metrics": {
           "shares_per_1000": {
-            "mean": 2.915784969745396,
-            "n": 203
+            "mean": 2.929756102596236,
+            "n": 205
           },
           "saves_per_1000": {
-            "mean": 7.8839949183445235,
-            "n": 203
+            "mean": 7.971446929745616,
+            "n": 205
           },
           "average_watch_time": {
             "mean": 4.683058823529413,
@@ -1136,9 +1136,9 @@
       {
         "subject": null,
         "format": "legacy_unclassified",
-        "reels": 245,
-        "shares_per_1000": 2.915784969745396,
-        "saves_per_1000": 7.8839949183445235,
+        "reels": 247,
+        "shares_per_1000": 2.929756102596236,
+        "saves_per_1000": 7.971446929745616,
         "average_watch_time": 4.683058823529413
       }
     ],
