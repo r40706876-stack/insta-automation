@@ -1,0 +1,44 @@
+{
+  "answer_correct": true,
+  "visual_relevance": true,
+  "hindi_readable": false,
+  "pronunciation_correct": false,
+  "audio_visual_match": true,
+  "answer_reveal_timing": true,
+  "revision_card_readable": true,
+  "reasons": [
+    "Scene 4 displays severely corrupted Hindi text containing English characters and OCR artifacts ('meee हित्य को 'e त्रिा पिटक' कहा जाता n w').",
+    "Audio narration in scene 4 literally reads out the corrupted OCR artifacts phonetically."
+  ],
+  "observed_answer": "B: बौद्ध धर्म",
+  "scene_evidence": [
+    {
+      "scene": 1,
+      "observation": "Question card displays two options (A: हिंदू धर्म, B: बौद्ध धर्म) with Hindi narration posing the challenge."
+    },
+    {
+      "scene": 2,
+      "observation": "A 2-second countdown timer animation prompts the viewer to answer."
+    },
+    {
+      "scene": 3,
+      "observation": "Answer is revealed as 'बौद्ध धर्म' accompanied by a 3D book model."
+    },
+    {
+      "scene": 4,
+      "observation": "Three books appear ('सुत्त पिटक', 'विनय पिटक', 'अभिधम्म पिटक'), but on-screen text and voiceover are garbled with OCR errors."
+    },
+    {
+      "scene": 5,
+      "observation": "Two book models compare 'हिंदू धर्म' and 'बौद्ध धर्म' under the header 'खुद को जाँचिए'."
+    },
+    {
+      "scene": 6,
+      "observation": "Final revision summary card is presented with clear and legible text."
+    }
+  ],
+  "sha256": "40b2277473116503b87a92d9e2c8bbf0ebad50bd1917b0e126a2e709351c3d22",
+  "reviewer": "gemini-3.8-flash / actual rendered video and audio",
+  "reviewed_at": "2026-12-31T19:10:17.218490+00:00",
+  "review_type": "automated_multimodal"
+}
