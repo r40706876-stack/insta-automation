@@ -1,0 +1,228 @@
+{
+  "type": null,
+  "title": "पंचायती राज संवैधानिक दर्जा",
+  "subject": "राजव्यवस्था",
+  "topic_key": "panchayati_raj_samvidhanik_darza",
+  "share_reason": "सही उत्तर याद रखने में मदद",
+  "recall": "याद रखने की ट्रिक: 73वां संविधान संशोधन अधिनियम, 1992।",
+  "pyq_challenge": true,
+  "share_card": {
+    "kind": "exam_confusion",
+    "recipient": "परीक्षा की तैयारी करने वाले मित्र",
+    "benefit": "73वां संशोधन 1992 का सही उत्तर याद रहेगा",
+    "cta": "दोस्त को अभी भेजें"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "heading": "पहले अपना जवाब चुनिए",
+      "explanation": "A या B — सोचिए",
+      "speech": "पंचायती राज संस्थाओं को किस अधिनियम द्वारा संवैधानिक दर्जा प्रदान कया गया? जाल पहचानिए।",
+      "teaches": "प्रश्न पहचान",
+      "visual_action": "व्यक्ति सोचता हुआ दिखाई देता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "assembly",
+          "action": "none",
+          "label": "पंचायती राज",
+          "id": "object_0",
+          "color": "#b6b9ad",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "hook_question": "पंचायती राज संस्थाओं को किस अधिनियम द्वारा संवैधानिक दर्जा प्रदान कया गया?",
+      "quiz_options": [
+        "A: 73वां संविधान संशोधन अधिनियम, 1993",
+        "B: 73वां संविधान संशोधन अधिनियम, 1992"
+      ],
+      "content_group": "single_topic"
+    },
+    {
+      "role": "challenge",
+      "heading": "कमेंट में लिखिए: A या B?",
+      "explanation": "दो सेकंड सोचिए: A या B?",
+      "speech": "दो सेकंड सोचिए: A या B?",
+      "teaches": "विकल्प तुलना",
+      "visual_action": "दो विकल्पों के बीच तुलना होती है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "coin",
+          "action": "move",
+          "label": "विकल्प A",
+          "id": "object_0",
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "color": "#f5bd3d",
+          "pos": [
+            -1.35,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "coin",
+          "action": "move",
+          "label": "विकल्प B",
+          "id": "object_1",
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "color": "#f5bd3d",
+          "pos": [
+            0.45,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "quiz_options": [
+        "A: 73वां संविधान संशोधन अधिनियम, 1993",
+        "B: 73वां संविधान संशोधन अधिनियम, 1992"
+      ]
+    },
+    {
+      "role": "reveal",
+      "heading": "सही उत्तर",
+      "explanation": "सही उत्तर है: 73वां संविधान संशोधन",
+      "speech": "सही उत्तर है: 73वां संविधान संशोधन अधिनियम, 1992।",
+      "teaches": "सही उत्तर पहचान",
+      "visual_action": "सही उत्तर का प्रदर्शन होता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "book",
+          "action": "open",
+          "label": "संविधान संशोधन",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "explain",
+      "heading": "तथ्य समझिए",
+      "explanation": "पंचायतीराज संस्थान भारत में ग्रामीण स्थानीय",
+      "speech": "पंचायतीराज संस्थान भारत में ग्रामीण स्थानीय स्वशासन की एक प्रणाली है।",
+      "teaches": "संशोधन महत्व",
+      "visual_action": "पंचायती राज संस्थाओं का प्रदर्शन होता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "assembly",
+          "action": "none",
+          "label": "पंचायती राज",
+          "id": "object_0",
+          "color": "#b6b9ad",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "role": "transfer",
+      "heading": "खुद को जाँचिए",
+      "explanation": "यही परीक्षा की आम गलती है।",
+      "speech": "यही परीक्षा की आम गलती है।",
+      "teaches": "याद शक्ति",
+      "visual_action": "व्यक्ति खुद को जाँचता हुआ दिखाई देता है",
+      "setting": "institution",
+      "objects": [
+        {
+          "kind": "scale",
+          "action": "rise",
+          "label": "याद शक्ति",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "to": [
+            0.0,
+            0,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "role": "revision",
+      "heading": "रिवीजन कार्ड",
+      "explanation": "याद रखने की ट्रिक: 73वां संविधान",
+      "speech": "याद रखने की ट्रिक: 73वां संविधान संशोधन अधिनियम, 1992।",
+      "teaches": "स्मरण",
+      "visual_action": "रिवीजन कार्ड का प्रदर्शन होता है",
+      "setting": "institution",
+      "revision_card": true,
+      "objects": [
+        {
+          "kind": "book",
+          "action": "none",
+          "label": "स्मृति",
+          "id": "object_0",
+          "color": "#59c7c5",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "reasons": [
+    "All scenes contain causal visual actions matching their teaching objectives; question and challenge scenes do not reveal the correct answer prematurely; evidence confirms 73rd Constitutional Amendment Act, 1992 as correct answer; topic matches previous key but is treated as non‑novel; all six scenes comply with schema."
+  ],
+  "novel_topic": false,
+  "scene_checks": [
+    {
+      "scene": 1,
+      "mechanism_matches": true
+    },
+    {
+      "scene": 2,
+      "mechanism_matches": true
+    },
+    {
+      "scene": 3,
+      "mechanism_matches": true
+    },
+    {
+      "scene": 4,
+      "mechanism_matches": true
+    },
+    {
+      "scene": 5,
+      "mechanism_matches": true
+    },
+    {
+      "scene": 6,
+      "mechanism_matches": true
+    }
+  ]
+}
